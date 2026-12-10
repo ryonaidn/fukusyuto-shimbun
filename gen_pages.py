@@ -10,7 +10,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SITE = "https://ryonaidn.github.io/hukusyuto-shimbun/"
+SITE = "https://ryonaidn.github.io/fukusyuto-shimbun/"
 SUPPORT = "https://ryonaidn.github.io/osaka-fukushuto-ouen/"
 GA4 = "G-116560TLS8"
 
@@ -85,7 +85,7 @@ FOOTER = f"""<footer>
 <a href="{SUPPORT}assets/shimbun.html">応援サイトの新聞タブ</a>
 </nav>
 <div class="disc">非公式の応援サイトです。大阪維新の会の公式サイトではありません。住民投票は2027年4月11日（予定）です。</div>
-<div class="ver">バージョン v1.4</div>
+<div class="ver">バージョン v1.5</div>
 </footer>
 </div>
 </body>

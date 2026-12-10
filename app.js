@@ -2,7 +2,7 @@
 // 静的HTMLを既定表示とし、データが読めた場合だけ描画を差し替える（RC-26）。
 (function () {
   "use strict";
-  var SITE = "https://ryonaidn.github.io/hukusyuto-shimbun/";
+  var SITE = "https://ryonaidn.github.io/fukusyuto-shimbun/";
   if (typeof ISSUES === "undefined" || !ISSUES.length) return;
 
   function esc(s) {

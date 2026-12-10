@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ryonaidn.github.io/hukusyuto-shimbun/sitemap.xml
+Sitemap: https://ryonaidn.github.io/fukusyuto-shimbun/sitemap.xml

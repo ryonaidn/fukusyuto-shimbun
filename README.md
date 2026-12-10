@@ -6,8 +6,8 @@
 でも読める。検索で見つけてもらうため、紙面画像に加えて記事本文を
 HTMLテキストでも掲載する。
 
-- 公開URL: https://ryonaidn.github.io/hukusyuto-shimbun/
-- リポジトリ: ryonaidn/hukusyuto-shimbun（GitHub Pages、main ブランチ直下）
+- 公開URL: https://ryonaidn.github.io/fukusyuto-shimbun/
+- リポジトリ: ryonaidn/fukusyuto-shimbun（GitHub Pages、main ブランチ直下）
 - ソース: ~/workspace/fukushuto-shimbun-site/
 
 ## 構成
