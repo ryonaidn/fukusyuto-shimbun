@@ -111,7 +111,13 @@ const ISSUES = [
     "headline": "住民投票は2027年4月11日（予定）",
     "sub": "協定書案が決まり、手続きは最終段階へ",
     "pdf": "issues/no1.pdf",
-    "video": null,
+    "video": {
+      "no": 132,
+      "title": "副首都新聞 第1号 新聞解説 ― 住民投票までのロードマップ",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-1.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-1-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-132"
+    },
     "pages": [
       { "label": "1面", "kicker": "一面", "headline": "住民投票は2027年4月11日（予定）　協定書案が決まり、手続きは最終段階へ", "img": "issues/no1-1.jpg" },
       { "label": "2面", "kicker": "数字とQ&A", "headline": "数字コーナーと、よくある質問3問", "img": "issues/no1-2.jpg" }
