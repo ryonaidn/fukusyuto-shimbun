@@ -85,7 +85,7 @@ FOOTER = f"""<footer>
 <a href="{SUPPORT}assets/shimbun.html">応援サイトの新聞タブ</a>
 </nav>
 <div class="disc">非公式の応援サイトです。大阪維新の会の公式サイトではありません。住民投票は2027年4月11日（予定）です。</div>
-<div class="ver">バージョン v1.1</div>
+<div class="ver">バージョン v1.2</div>
 </footer>
 </div>
 </body>
