@@ -23,6 +23,19 @@
     return "https://social-plugins.line.me/lineit/share?url=" +
       encodeURIComponent(shareUrl(issue)) + "&text=" + encodeURIComponent(shareText(issue));
   }
+  function videoBoxHtml(issue) {
+    var v = issue.video;
+    if (!v || !v.src) return "";
+    return '<div class="video-box">' +
+      "<h2>🎬 新聞解説動画（第" + issue.no + "号）</h2>" +
+      '<p class="v-note">動画を見聞きしながら、新聞も読めます。</p>' +
+      '<video controls preload="metadata"' +
+      (v.poster ? ' poster="' + esc(v.poster) + '"' : "") +
+      ' src="' + esc(v.src) + '"></video>' +
+      (v.page ? '<div class="btns"><a class="btn" href="' + esc(v.page) +
+        '">応援サイトの動画ページで見る</a></div>' : "") +
+      "</div>";
+  }
   function issueByNo(no) {
     for (var i = 0; i < ISSUES.length; i++) if (ISSUES[i].no === no) return ISSUES[i];
     return null;
@@ -47,6 +60,12 @@
       '<a class="btn" href="' + xHref(latest) + '" target="_blank" rel="noopener">Xで共有</a>' +
       '<a class="btn" href="' + lineHref(latest) + '" target="_blank" rel="noopener">LINEで共有</a>' +
       "</div>";
+
+    var kv = document.getElementById("kaisetsu-video");
+    if (kv) {
+      if (latest.video && latest.video.src) kv.innerHTML = videoBoxHtml(latest);
+      else kv.style.display = "none";
+    }
 
     var flash = document.getElementById("flash-text");
     if (flash) {
@@ -96,6 +115,11 @@
     var page = Math.min(Math.max(parseInt(params.get("p"), 10) || 1, 1), issue.pages.length);
 
     document.title = "副首都新聞 第" + issue.no + "号（" + issue.date + "）";
+    var rv = document.getElementById("reader-video");
+    if (rv) {
+      if (issue.video && issue.video.src) rv.innerHTML = videoBoxHtml(issue);
+      else rv.style.display = "none";
+    }
     var meta = document.getElementById("reader-meta");
     if (meta) {
       meta.innerHTML = "<b>第" + issue.no + "号</b>　" + esc(issue.date) + "　" +

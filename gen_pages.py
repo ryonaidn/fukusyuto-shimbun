@@ -85,7 +85,7 @@ FOOTER = f"""<footer>
 <a href="{SUPPORT}assets/shimbun.html">応援サイトの新聞タブ</a>
 </nav>
 <div class="disc">非公式の応援サイトです。大阪維新の会の公式サイトではありません。住民投票は2027年4月11日（予定）です。</div>
-<div class="ver">バージョン v1.8</div>
+<div class="ver">バージョン v1.9</div>
 </footer>
 </div>
 </body>
@@ -136,6 +136,32 @@ def issue_page(issue, prev_issue, next_issue):
 <a class="btn" href="../{esc(issue['pdf'])}" download>PDFをダウンロード</a>
 <a class="btn" href="{esc(x_url)}" target="_blank" rel="noopener">Xで共有</a>
 <a class="btn" href="{esc(line_url)}" target="_blank" rel="noopener">LINEで共有</a>
+</div>
+</section>""")
+
+    v = issue.get("video")
+    if v and v.get("src"):
+        vld = {
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            "name": v.get("title", f"副首都新聞 第{no}号 新聞解説"),
+            "description": desc,
+            "thumbnailUrl": [v["poster"]] if v.get("poster") else [og_image],
+            "uploadDate": issue.get("dateISO", ""),
+            "contentUrl": v["src"],
+        }
+        parts.append(
+            '<script type="application/ld+json">'
+            + json.dumps(vld, ensure_ascii=False) + "</script>")
+        poster_attr = f' poster="{esc(v["poster"])}"' if v.get("poster") else ""
+        page_btn = (f'<div class="btns"><a class="btn" href="{esc(v["page"])}">'
+                    "応援サイトの動画ページで見る</a></div>") if v.get("page") else ""
+        parts.append(f"""<section>
+<div class="video-box">
+<h2>🎬 新聞解説動画（第{no}号）</h2>
+<p class="v-note">動画を見聞きしながら、新聞も読めます。</p>
+<video controls preload="metadata"{poster_attr} src="{esc(v['src'])}"></video>
+{page_btn}
 </div>
 </section>""")
 

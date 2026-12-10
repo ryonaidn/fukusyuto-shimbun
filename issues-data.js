@@ -4,6 +4,10 @@
 //   2. この配列の先頭に1件追加する（articles に記事本文テキストも入れる）
 //   3. issues/latest-1.jpg と issues/latest.pdf を新号に差し替える
 //   4. python3 gen_pages.py で記事ページと sitemap.xml を再生成する
+//   5. 解説動画ができたら "video" に {no,title,src,poster,page} を入れる
+//      （毎回、紙面と解説動画の両方を貼る。動画ファイルは応援サイト側の
+//        公開URLを参照し、こちらへコピーしない。無い号は null で非表示）
+//   6. index.html / reader.html の静的フォールバック動画も最新号に差し替える
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
@@ -14,6 +18,13 @@ const ISSUES = [
     "headline": "「つなぎ連携協約」は後退ではない",
     "sub": "2028年に副首都として始めて、2031年の特別区へつなぐ二段構え",
     "pdf": "issues/no2.pdf",
+    "video": {
+      "no": 131,
+      "title": "副首都新聞 第2号 新聞解説 ― 「つなぎ連携協約」は後退ではない",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-2.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-2-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-131"
+    },
     "pages": [
       { "label": "1面", "kicker": "一面", "headline": "「つなぎ連携協約」は後退ではない", "img": "issues/no2-1.jpg" },
       { "label": "2面", "kicker": "特集", "headline": "「つなぎ」は段取りだ　2028年に始めて、2031年へ", "img": "issues/no2-2.jpg" },
@@ -100,6 +111,7 @@ const ISSUES = [
     "headline": "住民投票は2027年4月11日（予定）",
     "sub": "協定書案が決まり、手続きは最終段階へ",
     "pdf": "issues/no1.pdf",
+    "video": null,
     "pages": [
       { "label": "1面", "kicker": "一面", "headline": "住民投票は2027年4月11日（予定）　協定書案が決まり、手続きは最終段階へ", "img": "issues/no1-1.jpg" },
       { "label": "2面", "kicker": "数字とQ&A", "headline": "数字コーナーと、よくある質問3問", "img": "issues/no1-2.jpg" }

@@ -39,13 +39,23 @@ HTMLテキストでも掲載する。
      links）。見出しには「大阪」「副首都」等の検索語を自然に入れる。
      links は応援サイトの関連ページ（Q&A・判定所・ブログ等）へ。
    - 内容は副首都構想と大阪に関することだけ。一般ニュースは入れない。
-3. `python3 gen_pages.py` を実行し、`issues/no<N>.html` と `sitemap.xml`
+3. 解説動画（毎回、紙面と両方貼る）:
+   - `issues-data.js` のその号に `"video": {"no": 動画番号, "title": …,
+     "src": …, "poster": …, "page": …}` を入れる。動画ファイルは
+     応援サイト側の公開URL（assets/video-shimbun-kaisetsu-<N>.mp4 等）を
+     参照し、こちらへコピーしない（1本約22MBを毎号複製しないため）。
+     動画がまだ無い号は `"video": null`（自動で非表示、後付け可）。
+   - `index.html` と `reader.html` の静的フォールバック動画
+     （#kaisetsu-video / #reader-video 内）も最新号のものに差し替える。
+   - トップ・記事ページ・紙面リーダーにポスター付きで埋め込み再生される。
+     リーダーでは動画が上部に張り付くので、見聞きしながら紙面が読める。
+4. `python3 gen_pages.py` を実行し、`issues/no<N>.html` と `sitemap.xml`
    が再生成されたことを確認する。
-4. バージョン表記を +0.1 する（全HTMLのフッター「バージョン vX.Y」。
+5. バージョン表記を +0.1 する（全HTMLのフッター「バージョン vX.Y」。
    gen_pages.py 内の FOOTER も合わせて更新する）。
-5. スクリプト構文チェック（RC-21）: `node --check issues-data.js` と
+6. スクリプト構文チェック（RC-21）: `node --check issues-data.js` と
    `node --check app.js`、生成HTMLの目視確認。
-6. git commit して push する。GitHub Pages のビルド完了後、
+7. git commit して push する。GitHub Pages のビルド完了後、
    トップ・新号の記事ページ・紙面画像・PDFが HTTP 200 で
    最新内容になっていることをライブ確認する。
 

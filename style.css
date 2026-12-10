@@ -143,4 +143,15 @@ footer nav a{color:var(--green2);font-weight:700}
 footer .disc{border:1px solid var(--line);background:#fff;padding:10px 12px;
   margin:12px 0;font-size:12.5px}
 footer .ver{text-align:right;color:var(--muted);font-size:12px;margin-top:14px}
+
+/* ===== 新聞解説動画 ===== */
+.video-box{border:2px solid var(--green);background:#eef4ee;padding:14px;margin-top:14px}
+.video-box h2{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  font-size:20px;color:var(--green);letter-spacing:.06em;margin-bottom:4px}
+.video-box .v-note{font-size:13px;color:#3c453e;margin-bottom:10px}
+.video-box video{width:100%;aspect-ratio:16/9;background:#000;display:block}
+.video-box .btns{margin-top:10px}
+.reader .video-box{position:sticky;top:0;z-index:5;margin:0 0 12px;
+  box-shadow:0 4px 14px rgba(20,40,28,.18)}
+.reader .video-box video{max-width:560px;margin:0 auto}
 </style>
