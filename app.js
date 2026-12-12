@@ -10,11 +10,14 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
+  function label(issue) { return issue.label || ("第" + issue.no + "号"); }
+  function slug(issue) { return issue.slug || ("no" + issue.no); }
+  function key(issue) { return issue.slug || issue.no; }
   function shareText(issue) {
-    return "📰 副首都新聞 第" + issue.no + "号（" + issue.date + "）「" +
+    return "📰 副首都新聞 " + label(issue) + "（" + issue.date + "）「" +
       issue.headline + "」 #大阪副首都構想 #都構想 #大阪";
   }
-  function shareUrl(issue) { return SITE + "?no=" + issue.no; }
+  function shareUrl(issue) { return SITE + "?no=" + key(issue); }
   function xHref(issue) {
     return "https://twitter.com/intent/tweet?text=" +
       encodeURIComponent(shareText(issue)) + "&url=" + encodeURIComponent(shareUrl(issue));
@@ -27,7 +30,7 @@
     var v = issue.video;
     if (!v || !v.src) return "";
     return '<div class="video-box">' +
-      "<h2>🎬 新聞解説動画（第" + issue.no + "号）</h2>" +
+      "<h2>🎬 新聞解説動画（" + label(issue) + "）</h2>" +
       '<p class="v-note">動画を見聞きしながら、新聞も読めます。</p>' +
       '<video controls preload="metadata"' +
       (v.poster ? ' poster="' + esc(v.poster) + '"' : "") +
@@ -37,7 +40,7 @@
       "</div>";
   }
   function issueByNo(no) {
-    for (var i = 0; i < ISSUES.length; i++) if (ISSUES[i].no === no) return ISSUES[i];
+    for (var i = 0; i < ISSUES.length; i++) if (String(key(ISSUES[i])) === String(no)) return ISSUES[i];
     return null;
   }
 
@@ -46,15 +49,15 @@
   if (topEl) {
     var latest = ISSUES[0];
     topEl.innerHTML =
-      '<p class="meta"><b>最新号</b>　第' + latest.no + "号　" + esc(latest.date) +
+      '<p class="meta"><b>最新号</b>　' + label(latest) + "　" + esc(latest.date) +
       "　" + esc(latest.edition) + "</p>" +
       '<h2 class="headline">' + esc(latest.headline) + "</h2>" +
       '<p class="sub">' + esc(latest.sub || "") + "</p>" +
-      '<figure class="front-img"><a href="reader.html?no=' + latest.no + '">' +
-      '<img src="' + esc(latest.pages[0].img) + '" alt="副首都新聞 第' + latest.no +
-      '号 一面"></a><figcaption>第' + latest.no + "号 一面（タップで紙面を読む）</figcaption></figure>" +
+      '<figure class="front-img"><a href="reader.html?no=' + key(latest) + '">' +
+      '<img src="' + esc(latest.pages[0].img) + '" alt="副首都新聞 ' + label(latest) +
+      ' 一面"></a><figcaption>' + label(latest) + " 一面（タップで紙面を読む）</figcaption></figure>" +
       '<div class="btns">' +
-      '<a class="btn solid" href="reader.html?no=' + latest.no + '">紙面を読む</a>' +
+      '<a class="btn solid" href="reader.html?no=' + key(latest) + '">紙面を読む</a>' +
       '<a class="btn" href="' + esc(latest.pdf) + '" download>PDFをダウンロード</a>' +
       '<a class="btn" href="' + esc(latest.pages[0].img) + '" download>一面画像</a>' +
       '<a class="btn" href="' + xHref(latest) + '" target="_blank" rel="noopener">Xで共有</a>' +
@@ -69,27 +72,27 @@
 
     var flash = document.getElementById("flash-text");
     if (flash) {
-      flash.innerHTML = '<a href="reader.html?no=' + latest.no + '">副首都新聞 第' +
-        latest.no + "号（" + esc(latest.date) + "）を発行しました</a>";
+      flash.innerHTML = '<a href="reader.html?no=' + key(latest) + '">副首都新聞 ' +
+        label(latest) + "（" + esc(latest.date) + "）を発行しました</a>";
     }
 
     var pageList = document.getElementById("page-list");
     if (pageList) {
       pageList.innerHTML = latest.pages.map(function (p, i) {
-        return '<li><a href="reader.html?no=' + latest.no + "&p=" + (i + 1) + '">' +
+        return '<li><a href="reader.html?no=' + key(latest) + "&p=" + (i + 1) + '">' +
           '<img class="thumb" src="' + esc(p.img) + '" alt="" loading="lazy">' +
           '<span class="body"><span class="k">' + esc(p.label) + "　" + esc(p.kicker) +
           '</span><br><span class="t">' + esc(p.headline) + "</span>" +
-          '<span class="d">第' + latest.no + "号　" + esc(latest.date) + "</span></span></a></li>";
+          '<span class="d">' + label(latest) + "　" + esc(latest.date) + "</span></span></a></li>";
       }).join("");
     }
 
     var rank = document.getElementById("issue-rank");
     if (rank) {
       rank.innerHTML = ISSUES.slice(0, 5).map(function (issue) {
-        return '<li><a href="reader.html?no=' + issue.no + '">' +
-          '<span class="n">' + issue.no + '</span><span><span class="t">第' + issue.no +
-          "号　" + esc(issue.headline) + '</span><br><span class="d">' + esc(issue.date) +
+        return '<li><a href="reader.html?no=' + key(issue) + '">' +
+          '<span class="n">' + (issue.slug ? "夕" : issue.no) + '</span><span><span class="t">' + label(issue) +
+          "　" + esc(issue.headline) + '</span><br><span class="d">' + esc(issue.date) +
           "　" + esc(issue.edition) + "</span></span></a></li>";
       }).join("");
     }
@@ -99,9 +102,9 @@
   var archive = document.getElementById("archive-list");
   if (archive) {
     archive.innerHTML = ISSUES.map(function (issue) {
-      return '<li><a href="issues/no' + issue.no + '.html">' +
+      return '<li><a href="issues/' + slug(issue) + '.html">' +
         '<img class="thumb" src="' + esc(issue.pages[0].img) + '" alt="" loading="lazy">' +
-        '<span class="body"><span class="k">第' + issue.no + "号　" + esc(issue.edition) +
+        '<span class="body"><span class="k">' + label(issue) + "　" + esc(issue.edition) +
         '</span><br><span class="t">' + esc(issue.headline) + "</span>" +
         '<span class="d">' + esc(issue.date) + "</span></span></a></li>";
     }).join("");
@@ -111,10 +114,10 @@
   var reader = document.getElementById("reader");
   if (reader) {
     var params = new URLSearchParams(location.search);
-    var issue = issueByNo(parseInt(params.get("no"), 10)) || ISSUES[0];
+    var issue = issueByNo(params.get("no")) || ISSUES[0];
     var page = Math.min(Math.max(parseInt(params.get("p"), 10) || 1, 1), issue.pages.length);
 
-    document.title = "副首都新聞 第" + issue.no + "号（" + issue.date + "）";
+    document.title = "副首都新聞 " + label(issue) + "（" + issue.date + "）";
     var rv = document.getElementById("reader-video");
     if (rv) {
       if (issue.video && issue.video.src) rv.innerHTML = videoBoxHtml(issue);
@@ -122,7 +125,7 @@
     }
     var meta = document.getElementById("reader-meta");
     if (meta) {
-      meta.innerHTML = "<b>第" + issue.no + "号</b>　" + esc(issue.date) + "　" +
+      meta.innerHTML = "<b>" + label(issue) + "</b>　" + esc(issue.date) + "　" +
         esc(issue.edition) + "<br>" + esc(issue.headline);
     }
     var tabs = document.getElementById("page-tabs");
@@ -146,7 +149,7 @@
       page = Math.min(Math.max(p, 1), issue.pages.length);
       var pg = issue.pages[page - 1];
       sheet.innerHTML = '<a href="' + esc(pg.img) + '"><img src="' + esc(pg.img) +
-        '" alt="副首都新聞 第' + issue.no + "号 " + esc(pg.label) + "「" +
+        '" alt="副首都新聞 ' + label(issue) + " " + esc(pg.label) + "「" +
         esc(pg.headline) + '」"></a>';
       pos.textContent = pg.label + " / 全" + issue.pages.length + "ページ";
       prev.disabled = page <= 1;
@@ -155,7 +158,7 @@
       Array.prototype.forEach.call(tabs.children, function (b, i) {
         b.classList.toggle("on", i === page - 1);
       });
-      var url = "reader.html?no=" + issue.no + "&p=" + page;
+      var url = "reader.html?no=" + key(issue) + "&p=" + page;
       history.replaceState(null, "", url);
     }
     tabs.addEventListener("click", function (e) {

@@ -26,6 +26,18 @@ def load_issues():
     return json.loads(m.group(1))
 
 
+def label(issue):
+    return issue.get("label") or f"第{issue['no']}号"
+
+
+def slug(issue):
+    return issue.get("slug") or f"no{issue['no']}"
+
+
+def key(issue):
+    return issue.get("slug") or issue["no"]
+
+
 def esc(s):
     return html.escape(str(s), quote=True)
 
@@ -62,7 +74,7 @@ def header(title, desc, og_image, canonical, active=""):
 <body>
 <div class="wrap">
 <header>
-<div class="dateline"><span>大阪副首都構想 応援サイト（非公式）発行</span><span>朝刊・毎日発行・無料</span></div>
+<div class="dateline"><span>大阪副首都構想 応援サイト（非公式）発行</span><span>朝刊・夕刊 毎日発行・無料</span></div>
 <div class="masthead">
 <div class="kicker">大阪の副首都構想を伝える</div>
 <h1><a href="../index.html">副首都新聞</a></h1>
@@ -76,7 +88,7 @@ def header(title, desc, og_image, canonical, active=""):
 
 FOOTER = f"""<footer>
 <div class="f-title">副首都新聞</div>
-<p>大阪の副首都構想と大阪に関することだけを伝える、朝刊・全5ページのミニ新聞です。毎日発行、画像・PDFは無料で拡散歓迎です。</p>
+<p>大阪の副首都構想と大阪に関することだけを伝える、朝刊・夕刊 全5ページのミニ新聞です。毎日発行、画像・PDFは無料で拡散歓迎です。</p>
 <nav>
 <a href="../index.html">トップ</a>
 <a href="../archive.html">バックナンバー</a>
@@ -85,7 +97,7 @@ FOOTER = f"""<footer>
 <a href="{SUPPORT}assets/shimbun.html">応援サイトの新聞タブ</a>
 </nav>
 <div class="disc">非公式の応援サイトです。大阪維新の会の公式サイトではありません。住民投票は2027年4月11日（予定）です。</div>
-<div class="ver">バージョン v2.4</div>
+<div class="ver">バージョン v2.5</div>
 </footer>
 </div>
 </body>
@@ -95,13 +107,14 @@ FOOTER = f"""<footer>
 
 def issue_page(issue, prev_issue, next_issue):
     no = issue["no"]
-    title = f"副首都新聞 第{no}号（{issue['date']}）{issue['headline']}｜大阪の副首都構想"
-    desc = (f"副首都新聞 第{no}号 {issue['date']} {issue['edition']}。"
+    lab = label(issue)
+    title = f"副首都新聞 {lab}（{issue['date']}）{issue['headline']}｜大阪の副首都構想"
+    desc = (f"副首都新聞 {lab} {issue['date']} {issue['edition']}。"
             f"大見出し「{issue['headline']}」。{issue.get('sub', '')}"
-            "大阪の副首都構想と大阪に関することだけを伝える朝刊です。")
-    canonical = f"{SITE}issues/no{no}.html"
+            "大阪の副首都構想と大阪に関することだけを伝える新聞です。")
+    canonical = f"{SITE}issues/{slug(issue)}.html"
     og_image = SITE + issue["pages"][0]["img"]
-    share_text = (f"📰 副首都新聞 第{no}号（{issue['date']}）「{issue['headline']}」"
+    share_text = (f"📰 副首都新聞 {lab}（{issue['date']}）「{issue['headline']}」"
                   " #大阪副首都構想 #都構想 #大阪")
     from urllib.parse import quote
     x_url = ("https://twitter.com/intent/tweet?text=" + quote(share_text)
@@ -125,14 +138,14 @@ def issue_page(issue, prev_issue, next_issue):
         + json.dumps(ld, ensure_ascii=False) + "</script>")
 
     parts.append(f"""<section class="top-story">
-<p class="meta"><b>第{no}号</b>　{esc(issue['date'])}　{esc(issue['edition'])}</p>
+<p class="meta"><b>{lab}</b>　{esc(issue['date'])}　{esc(issue['edition'])}</p>
 <h2 class="headline">{esc(issue['headline'])}</h2>
 <p class="sub">{esc(issue.get('sub', ''))}</p>
-<figure class="front-img"><a href="../reader.html?no={no}">
-<img src="../{esc(issue['pages'][0]['img'])}" alt="副首都新聞 第{no}号 一面「{esc(issue['headline'])}」"></a>
-<figcaption>第{no}号 一面（タップで紙面を読む）</figcaption></figure>
+<figure class="front-img"><a href="../reader.html?no={key(issue)}">
+<img src="../{esc(issue['pages'][0]['img'])}" alt="副首都新聞 {lab} 一面「{esc(issue['headline'])}」"></a>
+<figcaption>{lab} 一面（タップで紙面を読む）</figcaption></figure>
 <div class="btns">
-<a class="btn solid" href="../reader.html?no={no}">紙面で読む</a>
+<a class="btn solid" href="../reader.html?no={key(issue)}">紙面で読む</a>
 <a class="btn" href="../{esc(issue['pdf'])}" download>PDFをダウンロード</a>
 <a class="btn" href="{esc(x_url)}" target="_blank" rel="noopener">Xで共有</a>
 <a class="btn" href="{esc(line_url)}" target="_blank" rel="noopener">LINEで共有</a>
@@ -144,7 +157,7 @@ def issue_page(issue, prev_issue, next_issue):
         vld = {
             "@context": "https://schema.org",
             "@type": "VideoObject",
-            "name": v.get("title", f"副首都新聞 第{no}号 新聞解説"),
+            "name": v.get("title", f"副首都新聞 {lab} 新聞解説"),
             "description": desc,
             "thumbnailUrl": [v["poster"]] if v.get("poster") else [og_image],
             "uploadDate": issue.get("dateISO", ""),
@@ -158,7 +171,7 @@ def issue_page(issue, prev_issue, next_issue):
                     "応援サイトの動画ページで見る</a></div>") if v.get("page") else ""
         parts.append(f"""<section>
 <div class="video-box">
-<h2>🎬 新聞解説動画（第{no}号）</h2>
+<h2>🎬 新聞解説動画（{lab}）</h2>
 <p class="v-note">動画を見聞きしながら、新聞も読めます。</p>
 <video controls preload="metadata"{poster_attr} src="{esc(v['src'])}"></video>
 {page_btn}
@@ -180,7 +193,7 @@ def issue_page(issue, prev_issue, next_issue):
 
     # 紙面リスト
     items = "".join(
-        f'<li><a href="../reader.html?no={no}&p={i + 1}">'
+        f'<li><a href="../reader.html?no={key(issue)}&p={i + 1}">'
         f'<img class="thumb" src="../{esc(p["img"])}" alt="" loading="lazy">'
         f'<span class="body"><span class="k">{esc(p["label"])}　{esc(p["kicker"])}</span><br>'
         f'<span class="t">{esc(p["headline"])}</span></span></a></li>'
@@ -192,9 +205,9 @@ def issue_page(issue, prev_issue, next_issue):
 
     nav_parts = []
     if prev_issue:
-        nav_parts.append(f'<a class="btn" href="no{prev_issue["no"]}.html">‹ 第{prev_issue["no"]}号</a>')
+        nav_parts.append(f'<a class="btn" href="{slug(prev_issue)}.html">‹ {label(prev_issue)}</a>')
     if next_issue:
-        nav_parts.append(f'<a class="btn" href="no{next_issue["no"]}.html">第{next_issue["no"]}号 ›</a>')
+        nav_parts.append(f'<a class="btn" href="{slug(next_issue)}.html">{label(next_issue)} ›</a>')
     if nav_parts:
         parts.append('<section><div class="btns">' + "".join(nav_parts) + "</div></section>")
 
@@ -213,9 +226,9 @@ def main():
     for i, issue in enumerate(issues):
         prev_issue = issues[i + 1] if i + 1 < len(issues) else None
         next_issue = issues[i - 1] if i > 0 else None
-        out = ROOT / "issues" / f"no{issue['no']}.html"
+        out = ROOT / "issues" / f"{slug(issue)}.html"
         out.write_text(issue_page(issue, prev_issue, next_issue), encoding="utf-8")
-        urls.append((f"{SITE}issues/no{issue['no']}.html", issue.get("dateISO", "")))
+        urls.append((f"{SITE}issues/{slug(issue)}.html", issue.get("dateISO", "")))
         print("generated", out.relative_to(ROOT))
 
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
