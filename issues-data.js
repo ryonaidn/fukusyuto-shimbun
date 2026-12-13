@@ -10,6 +10,149 @@
 //   6. index.html / reader.html の静的フォールバック動画も最新号に差し替える
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
+  {
+    "no": 5,
+    "date": "2026年12月14日（月）",
+    "dateISO": "2026-12-14",
+    "edition": "朝刊・全5ページ",
+    "headline": "窓口は今の場所で続く",
+    "sub": "学校・医療・ごみ・防災、毎日の窓口は今の場所で続く　区長は選挙で選ぶ",
+    "pdf": "issues/no5.pdf",
+    "video": {
+      "no": 142,
+      "title": "副首都新聞 第5号 新聞解説 ― 窓口は今の場所で続く",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-5.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-5-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-142"
+    },
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "窓口は今の場所で続く",
+        "img": "issues/no5-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "変わらないこと　変わるのは決める場所、暮らしの土台は続く",
+        "img": "issues/no5-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "区で差が出る？　財源は財政調整で下支え、工夫は各区で",
+        "img": "issues/no5-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと118日　手順を並べる",
+        "img": "issues/no5-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます",
+        "img": "issues/no5-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "窓口は今の場所で続く　学校・医療・ごみ・防災、毎日の暮らしはそのまま",
+        "body": [
+          "特別区ができたら、毎日の暮らしはどうなるのか。今の24区役所は地域自治区の窓口として残り、住民票も相談も今の場所で続けられます。小中学校・保育・ごみ収集といった身近な仕事は特別区へ、消防や上下水道など広域の仕事は大阪府へ移ります。",
+          "第二の柱は「区長は選挙で」です。今の区長は大阪市長が任命しますが、特別区では区長も区議会も住民が選挙で選びます。財源は財政調整の仕組みで下支えされ、税収の75.1％が特別区側へ配分される試算です（2023〜2025年度平均）。",
+          "住民投票は2027年4月11日（予定）。2026年12月14日からあと118日です。暮らしの土台は続きます。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "変わらないこと　仕事の分け方、ひと目表",
+        "body": [
+          "住民票・戸籍・相談、小中学校・保育、福祉・子育て支援、ごみ収集といった身近な仕事は特別区が担います。今の24区は地域自治区として残り、事務所は今の区役所の場所に置かれます。相談に行く場所も、手続きの窓口も、今までどおりです。",
+          "消防や上下水道のように、広域で担う方が効率的な仕事は大阪府がまとめて担います。災害時の拠点の置き方は地域防災計画で決まる話で、「4か所だけ」と決まった事実はありません。",
+          "敬老パスなどの福祉の廃止や、水道料金の値上げは決まっていません。独自施策の最終判断は各区の予算と条例で決まります。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "判定所60件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/taian.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "区で差が出る？　財政調整75.1％、平準化の仕組み",
+        "body": [
+          "「区によってサービスに差が出るのでは」という心配を確かめました。子育て支援や医療費助成の上乗せなど、独自施策は各区の判断になります。ただし財源は財政調整の仕組みで下支えされ、固定資産税や法人市民税など府税化した税のうち75.1％が特別区財政調整交付金として4つの特別区へ配分される試算です（2023〜2025年度平均）。",
+          "財政シミュレーションでは10年すべて黒字、使える財源の累計は8,833億円で、市存続ケースの3,936億円を上回ります。ただし前提次第で動く試算です。給食費の無償化や子ども医療費の最終判断は、まだ決まっていません。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "判定所60件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/taian.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと118日　住民投票までの手順を並べました",
+        "body": [
+          "2026年11月26日に協定書案が決定し、2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票が行われます。その後、2027年6月から9月に副首都の指定申請、同年秋ごろに指定の見通しです。2028年4月から連携協約で副首都として始動し、賛成の場合は2031年1月1日に特別区が設置されます。日程には予定と見通しが含まれます。",
+          "4つの特別区は、淀川区（人口526,548人・区議13人・職員約2,400人）、北区（710,023人・17人・約3,100人）、中央区（678,219人・18人・約3,300人）、天王寺区（892,745人・22人・約4,000人）で、合計人口2,807,535人、区議70人、職員約12,800人です。人口は府・市資料、職員は協定書案の目安です。"
+        ],
+        "links": [
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          },
+          {
+            "label": "住民投票のページ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/vote.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます　学校・ごみと防災・住所",
+        "body": [
+          "学校は特別区へ引き継がれ、通う学校そのものは続きます。特別区の設置だけで転校・転園を迫られる話ではありません。学校名の表記は変わる見込みです。給食費の無償化など独自施策の最終判断は未確定です。",
+          "ごみ収集は身近な仕事として特別区へ引き継がれ、暮らしの土台は続きます。消防など広域の仕事は大阪府がまとめて担います。災害時の拠点の置き方は地域防災計画で決まる話です。",
+          "住所表記は特別区名に変わりますが、今の区名は地域自治区の名前として残ります。地名そのものが消えるわけではありません。免許証など個別の手続きの要否は、まだ決まっていない部分があります。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "応援サイトのトップ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/"
+          }
+        ]
+      }
+    ]
+  },
  {
    "no": 2,
    "slug": "yukan2",
