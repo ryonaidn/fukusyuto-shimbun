@@ -10,6 +10,149 @@
 //   6. index.html / reader.html の静的フォールバック動画も最新号に差し替える
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
+  {
+    "no": 6,
+    "date": "2026年12月15日（火）",
+    "dateISO": "2026-12-15",
+    "edition": "朝刊・全5ページ",
+    "headline": "学校も公園も まちの宝は引き継ぐ",
+    "sub": "身近な施設は特別区へ、広域の施設は府へ　動物園はそのまま",
+    "pdf": "issues/no6.pdf",
+    "video": {
+      "no": 145,
+      "title": "副首都新聞 第6号 新聞解説 ― 学校も公園も まちの宝は引き継ぐ",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-6.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-6-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-145"
+    },
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "学校も公園も まちの宝は引き継ぐ",
+        "img": "issues/no6-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "施設の行き先　身近な施設は特別区、大きな施設は府へ",
+        "img": "issues/no6-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "財産は消える？　消えるのではなく、役割に合わせて引き継ぐ",
+        "img": "issues/no6-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと117日　手順を並べる",
+        "img": "issues/no6-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます",
+        "img": "issues/no6-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "学校も公園も まちの宝は引き継ぐ　財産12兆6,088億円、約7割は身近な側へ",
+        "body": [
+          "大阪市の財産は12兆6,088億円。特別区ができたら、学校や公園はどうなるのでしょうか。身近な施設は特別区へ、大きな施設は大阪府へ。財産は消えるのではなく、役割に合わせて引き継がれます。約7割の8兆9,617億円は特別区と広域連合の側、3兆6,471億円は大阪府の側です（協定書案 別表第2-4総括表）。",
+          "第二の柱は「動物園はそのまま」です。天王寺動物園と大阪市立美術館は地方独立行政法人が所有し運営する施設で、そもそも大阪市の財産ではないため財産分け（承継）の対象外です。今の法人が運営を続けます。",
+          "住民投票は2027年4月11日（予定）。2026年12月15日からあと117日です。まちの宝は引き継がれます。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "施設の行き先　身近な施設は特別区、大きな施設は府へ",
+        "body": [
+          "小中学校・保育所・地域の公園・区民センター・市営住宅など身近な施設は特別区へ引き継がれます。市営住宅は所在する特別区が「特別区営住宅」として引き継ぎます。通う学校そのものは続きます。",
+          "長居スタジアムや広域道路・河川、広域防災、消防や上下水道など大きな施設と広域の仕事は大阪府へ引き継がれます。施設の行き先は別表の財産目録で施設ごとに定められています。",
+          "天王寺動物園と大阪市立美術館は独立行政法人の施設で、財産分けの対象外です。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "判定所61件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/taian.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "財産は消える？　内訳を開示します",
+        "body": [
+          "「市の財産がなくなるのでは」「府に取られるのでは」という心配を確かめました。財産12兆6,088億円のうち8兆9,617億円は特別区と広域連合へ、3兆6,471億円は大阪府へ引き継がれます（協定書案 別表第2-4総括表）。約7割は身近な側に残る計算です。",
+          "庁舎の新築はなく、初期コスト624億円の約9割はシステム改修です。市債の残高2兆7,569億円のうち2兆7,550億円は大阪府が引き継ぎます。財産も借金も開示します。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "判定所61件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/taian.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと117日　住民投票までの手順を並べました",
+        "body": [
+          "2026年11月26日に協定書案が決定し、2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票が行われます。その後、2027年6月から9月に副首都の指定申請、同年秋ごろに指定の見通しです。2028年4月から連携協約で副首都として始動し、賛成の場合は2031年1月1日に特別区が設置されます。日程には予定と見通しが含まれます。",
+          "4つの特別区は、淀川区（人口526,548人・区議13人・職員約2,400人）、北区（710,023人・17人・約3,100人）、中央区（678,219人・18人・約3,300人）、天王寺区（892,745人・22人・約4,000人）で、合計人口2,807,535人、区議70人、職員約12,800人です。人口は府・市資料、職員は協定書案の目安です。"
+        ],
+        "links": [
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          },
+          {
+            "label": "住民投票のページ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/vote.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます　動物園・大きな施設・学校と公園",
+        "body": [
+          "天王寺動物園と大阪市立美術館は地方独立行政法人が所有し運営する施設で、財産分けの対象外です。今の法人が運営を続けます。",
+          "長居スタジアムのような大きな施設は、広域で管理し活用するため大阪府へ引き継がれます。施設がなくなるわけではありません。",
+          "小中学校・保育所・地域の公園など身近な施設は特別区へ引き継がれ、通う場所そのものは続きます。市営住宅も特別区営住宅として引き継がれます。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "応援サイトのトップ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/"
+          }
+        ]
+      }
+    ]
+  },
  {
    "no": 3,
    "slug": "yukan3",
