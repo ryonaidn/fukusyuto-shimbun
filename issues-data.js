@@ -528,7 +528,7 @@ const ISSUES = [
    "dateISO": "2026-12-13",
    "edition": "夕刊・全5ページ",
    "headline": "大阪、プラスだらけ",
-   "sub": "75.1％が戻る、10年すべて黒字、窓口は24か所そのまま",
+   "sub": "75.1％が戻る、10年すべて黒字、窓口は24か所そのまま（2026年12月16日、2面に連携協約の訂正を明記して差し替え）",
    "pdf": "issues/yukan2.pdf",
    "video": null,
    "pages": [
@@ -1039,12 +1039,12 @@ const ISSUES = [
     "dateISO": "2026-12-11",
     "edition": "朝刊・全5ページ",
     "headline": "「つなぎ連携協約」は後退ではない",
-    "sub": "2028年に副首都として始めて、2031年の特別区へつなぐ二段構え",
+    "sub": "2028年に副首都として始めて、2031年の特別区へつなぐ二段構え（2026年12月16日、2面に連携協約の訂正を明記して差し替え）",
     "pdf": "issues/no2.pdf",
     "video": {
       "no": 131,
       "title": "副首都新聞 第2号 新聞解説 ― 「つなぎ連携協約」は後退ではない",
-      "src": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-2.mp4",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-2.mp4",
       "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-2-poster.jpg",
       "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-131"
     },
@@ -1062,7 +1062,7 @@ const ISSUES = [
         "body": [
           "大阪の副首都構想をめぐり、2028年4月から連携協約で副首都として始め、2031年1月1日の特別区設置へつなぐ「二段構え」が示されています。「つなぎ連携協約」という言葉に「後退や」「形だけや」という声も上がっていますが、中身を見ると、これは副首都を早く始めるための段取りです。",
           "連携協約は地方自治法252条の2に基づく正式な協定で、結ぶにも変えるにも大阪府議会と大阪市会、両方の議決が必要です。副首都の指定を受けると、基本計画の共同策定、共同組織の設置、協議会の年2回以上の開催と議会への報告・公表が求められます。",
-          "一方で、連携協約には財政調整がなく、公選の区長も生まれません。協定に依存する分、壊れやすい仕組みでもあります。だからこそ本命は特別区で、連携協約は特別区までの空白を埋める「つなぎ」です。詳しくは2面の特集で読み解きます。"
+          "一方で、連携協約には財政調整がなく、公選の区長も生まれません。双方の議決で変更・廃止でき、片方が予算を通さなければ中身が空洞化し得る仕組みでもあります。だからこそ本命は特別区で、連携協約は特別区までの空白を埋める「つなぎ」です。詳しくは2面の特集で読み解きます。"
         ],
         "links": [
           { "label": "ブログ第200回「『つなぎ連携協約』は後退なのか？」", "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/blog-article.html?no=200" },
