@@ -10,10 +10,153 @@
 //   6. index.html / reader.html の静的フォールバック動画も最新号に差し替える
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
+  {
+    "no": 7,
+    "date": "2026年12月16日（水）",
+    "dateISO": "2026-12-16",
+    "edition": "朝刊・全5ページ",
+    "headline": "消防も水道も 司令塔は一つに",
+    "sub": "消防・上下水道・都市計画は大阪府へ一本化、身近な暮らしは特別区",
+    "pdf": "issues/no7.pdf",
+    "video": {
+      "no": 148,
+      "title": "副首都新聞 第7号 新聞解説 ― 消防も水道も 司令塔は一つに",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-7.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-7-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-148"
+    },
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "消防も水道も 司令塔は一つに",
+        "img": "issues/no7-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "広域の仕事　消防・水道・都市計画は府へ一本化",
+        "img": "issues/no7-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "新しい二重行政？　線引きで同じ仕事の重複を減らす",
+        "img": "issues/no7-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと116日　手順を並べる",
+        "img": "issues/no7-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます",
+        "img": "issues/no7-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "消防も水道も 司令塔は一つに　大阪全体を一つの司令塔で動かす",
+        "body": [
+          "消防も上下水道も都市計画も、大阪府が一本化して担います。市域を越える仕事ほど、一つの司令塔で進める形です。福祉や子育て、窓口など身近な仕事は4つの特別区が担います。大阪全体を一つの司令塔で動かし、暮らしは身近な区で守ります。",
+          "第二の柱は「都市計画は府へ」です。成長戦略・インフラ・都市計画を大阪府に一本化し、まちづくりの二度手間をなくします。なにわ筋線や淀川左岸線のように市域を越える事業も、府がまとめて進めます。",
+          "住民投票は2027年4月11日（予定）。2026年12月16日からあと116日です。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "広域の仕事　消防・水道・都市計画は府へ一本化",
+        "body": [
+          "消防のような広域の事務は、大阪府が一元的に担う設計です。協定書案には「大阪消防庁」「大阪警視庁」（いずれも仮称）の整備を国に提起することも書かれています。上下水道も同じ考え方で、広域で担う方が効率的な仕事は府がまとめて担います。",
+          "都市計画や成長戦略は、府と市で似た仕事を二重に担う二重行政の代表例でした。協定書案では、成長戦略・インフラ・都市計画を大阪府に一本化します。福祉・子育て・教育、窓口・学校・公園など身近な仕事は特別区が担い、今の場所で続きます。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "判定所61件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/taian.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "新しい二重行政？　連携協約だけでは足りない理由",
+        "body": [
+          "「特別区と府で、新しい二重行政ができるのでは」という心配を確かめました。広域の司令塔は大阪府、身近な暮らしは4つの特別区。この線引きで、同じことを両方で作る重複を減らす狙いです。一方で、府と特別区の調整の手間や、意見が割れたときの懸念も残ります。",
+          "連携協約は地方自治法第252条の2に基づく法制度で、首長同士の口約束ではありません。首長が交代しても自動では失効せず、変更や廃止には府議会と市議会の双方の議決が要ります。一方で、事業には各自治体の予算や条例、職員配置が必要です。片方が予算を通さなければ実務は止まり得て、協約が残っても中身が空洞化するリスクがあります。協約は入口、特別区は土台です。",
+          "財政調整では、府に移った税の75.1％が特別区側へ配分される試算です（2023〜2025年度平均）。残る24.9％は府に残り、消防や上下水道、都市計画など広域の仕事に使われます。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "判定所61件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/taian.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと116日　住民投票までの手順を並べました",
+        "body": [
+          "2026年11月26日に協定書案が決定し、2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票が行われます。その後、2027年6月から9月に副首都の指定申請、同年秋ごろに指定の見通しです。2028年4月から連携協約で副首都として始動し、賛成の場合は2031年1月1日に特別区が設置されます。日程には予定と見通しが含まれます。",
+          "4つの特別区は、淀川区（人口526,548人・区議13人・職員約2,400人）、北区（710,023人・17人・約3,100人）、中央区（678,219人・18人・約3,300人）、天王寺区（892,745人・22人・約4,000人）で、合計人口2,807,535人、区議70人、職員約12,800人です。人口は府・市資料、職員は協定書案の目安です。"
+        ],
+        "links": [
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          },
+          {
+            "label": "住民投票のページ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/vote.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます　消防・水道料金・ほかの市町村",
+        "body": [
+          "消防は大阪府が一元的に担う設計です。現場の消防署や出動の仕組みがなくなる話ではなく、広域で応援しやすくするための司令塔の一元化が目的です。",
+          "上下水道は大阪府がまとめて担います。料金の改定や具体額は、現時点では決まっていません。老朽化した水道管の更新などを広域で進める仕組みの整理が先です。",
+          "今回の住民投票と特別区設置の対象は大阪市です。堺市やほかの市町村がそのまま特別区になるわけではありません。府に移った税が他市の予算に回る仕組みでもありません。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "応援サイトのトップ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/"
+          }
+        ]
+      }
+    ]
+  },
  {
    "no": 4,
    "slug": "yukan4",
-   "label": "夕刊 第3号",
+   "label": "夕刊 第4号",
    "date": "2026年12月15日（火）",
    "dateISO": "2026-12-15",
    "edition": "夕刊・全5ページ",
