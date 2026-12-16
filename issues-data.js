@@ -10,6 +10,149 @@
 //   6. index.html / reader.html の静的フォールバック動画も最新号に差し替える
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
+  {
+    "no": 8,
+    "date": "2026年12月17日（木）",
+    "dateISO": "2026-12-17",
+    "edition": "朝刊・全5ページ",
+    "headline": "区長も区議会も、地域で選ぶ",
+    "sub": "24区は地域自治区に、区議会は4区計70人、窓口は今の場所で",
+    "pdf": "issues/no8.pdf",
+    "video": {
+      "no": 151,
+      "title": "副首都新聞 第8号 新聞解説 ― 区長も区議会も、地域で選ぶ",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-8.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-8-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-151"
+    },
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "区長も区議会も、地域で選ぶ",
+        "img": "issues/no8-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "行政区と特別区　なにが変わる？",
+        "img": "issues/no8-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "役所が増える？　役割分担と既存活用で答える",
+        "img": "issues/no8-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと115日　手順を並べる",
+        "img": "issues/no8-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます",
+        "img": "issues/no8-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "区長も区議会も、地域で選ぶ　身近な決定は地域で選ぶ",
+        "body": [
+          "今の24行政区では、区長は市長が任命します。特別区では選挙で選ぶ区長と区議会が、子育てや福祉、地域のまちづくりなど身近な予算と事業を決めます。区議会は4つの特別区で合計70人です。今の24区役所は地域自治区の窓口として残ります。身近な決定は、地域で選ぶ形になります。",
+          "第二の柱は「24区は地域自治区に」です。住民票や戸籍、保育所入所などの窓口手続きは今の区役所で続きます。本庁舎も新築せず、淀川区の十三東や天王寺区の真法院町など既存庁舎を活用する計画です。",
+          "住民投票は2027年4月11日（予定）。2026年12月17日からあと115日です。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "行政区と特別区　なにが変わる？決める人と議会",
+        "body": [
+          "今の24行政区の区長は市長が任命し、身近な予算は市議会1本で全体調整します。特別区では区長も区議会も選挙で選び、子育てや福祉など身近な予算を区議会が審議します。区議会の定数は4区合計70人です。",
+          "窓口は今の24区役所が地域自治区として残り、本庁舎も既存庁舎を活用します。広域の仕事は大阪府へ一本化し、財政調整では府に移った税の75.1％が特別区側へ配分される試算です（2023〜2025年度平均）。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "判定所61件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/taian.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "役所が増える？　任命と公選、なにが違う？",
+        "body": [
+          "「区が4つに分かれて役所が増え、二重にならないか」という心配を確かめました。広域の仕事は大阪府へ一本化し、身近なサービスは4つの特別区が担います。本庁舎は新築せず既存庁舎を使い、区議会は4区計70人です。一方で、区間の調整や議会運営の手間が増えるのではという慎重な見方も残ります。",
+          "連携協約は地方自治法第252条の2に基づく法制度で、首長同士の口約束ではありません。首長が交代しても自動では失効せず、変更や廃止には府議会と市議会の双方の議決が要ります。一方で、事業には各自治体の予算や条例、職員配置が必要です。片方が予算を通さなければ実務は止まり得て、協約が残っても中身が空洞化するリスクがあります。協約は入口、特別区は土台です。",
+          "財政調整では、府に移った税の75.1％が特別区側へ配分される試算です（2023〜2025年度平均）。残る24.9％は府に残り、消防や上下水道、都市計画など広域の仕事に使われます。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "判定所61件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/taian.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと115日　住民投票までの手順を並べました",
+        "body": [
+          "2026年11月26日に協定書案が決定し、2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票が行われます。その後、2027年6月から9月に副首都の指定申請、同年秋ごろに指定の見通しです。2028年4月から連携協約で副首都として始動し、賛成の場合は2031年1月1日に特別区が設置されます。日程には予定と見通しが含まれます。",
+          "4つの特別区は、淀川区（人口526,548人・区議13人・職員約2,400人）、北区（710,023人・17人・約3,100人）、中央区（678,219人・18人・約3,300人）、天王寺区（892,745人・22人・約4,000人）で、合計人口2,807,535人、区議70人、職員約12,800人です。人口は府・市資料、職員は協定書案の目安です。"
+        ],
+        "links": [
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          },
+          {
+            "label": "住民投票のページ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/vote.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます　庁舎・窓口・区の差",
+        "body": [
+          "本庁舎を新しく建てる計画ではありません。淀川区の十三東や天王寺区の真法院町など、今ある既存庁舎を活用する計画です。初期コスト624億円の約9割はシステム改修で、庁舎の新築はありません。",
+          "今の24区は地域自治区として残ります。住民票や戸籍、保育所入所などの窓口手続きは、これまで通り今の区役所で続けられます。変わるのは決める仕組みで、窓口の場所ではありません。",
+          "固定資産税などの広域税は府税とし、その75.1％（2023〜2025年度平均の試算）を交付金として各区に配る財政調整の仕組みが用意されています。残る24.9％は消防や水道など広域の仕事に使われます。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "応援サイトのトップ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/"
+          }
+        ]
+      }
+    ]
+  },
  {
    "no": 5,
    "slug": "yukan5",
