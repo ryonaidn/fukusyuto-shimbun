@@ -10,6 +10,149 @@
 //   6. index.html / reader.html の静的フォールバック動画も最新号に差し替える
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
+  {
+    "no": 9,
+    "date": "2026年12月18日（金）",
+    "dateISO": "2026-12-18",
+    "edition": "朝刊・全5ページ",
+    "headline": "「副首都」って何をするまち？",
+    "sub": "首都移転ではない非常時の備えと第二の成長エンジン、あと114日",
+    "pdf": "issues/no9.pdf",
+    "video": {
+      "no": 154,
+      "title": "副首都新聞 第9号 新聞解説 ― 「副首都」って何をするまち？",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-9.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-9-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-154"
+    },
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "「副首都」って何をするまち？",
+        "img": "issues/no9-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "二つの柱と多極分散",
+        "img": "issues/no9-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "もう決まった？　指定・災害・国費を確かめる",
+        "img": "issues/no9-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと114日　手順を並べる",
+        "img": "issues/no9-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます",
+        "img": "issues/no9-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "「副首都」って何をするまち？　首都移転ではない備え",
+        "body": [
+          "2026年に成立した副首都関連法では、副首都を首都機能の代替と日本の経済発展に資する機能を担う地域と定めています。国会や中央官庁が丸ごと引っ越す首都移転ではありません。東京が止まっても国が止まらない備えと、第二の成長の柱をつくる仕組みです。",
+          "柱の一つは非常時のバックアップで、首都直下地震などで東京が止まったとき国会・政府機能を一時的に引き受けられる受け皿づくりです。もう一つは第二の成長エンジンで、東京以外の成長の柱を育てます。",
+          "住民投票は2027年4月11日（予定）。2026年12月18日からあと114日です。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "二つの柱と多極分散　非常時の備えと成長の柱",
+        "body": [
+          "副首都が目指すのは、非常時の備えと平時の成長という二つの柱です。指定候補には大阪のほか北海道・愛知・福岡も挙がり、複数指定が可能な多極分散の設計です。ミニ東京を作る話ではありません。",
+          "2026年の協定書案には「大阪警視庁」「大阪消防庁」（いずれも仮称）の設置を国に求める提起も盛り込まれました。あくまで国への提案段階です。窓口は今の24区役所が地域自治区として残ります。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "判定所61件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/taian.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "もう決まった？　南海トラフと国費を確かめる",
+        "body": [
+          "「大阪が副首都に決まったのか」という疑問を確かめました。法律は枠組みを定めた段階で、政府は2027年6月以降に申し出を受け付け、10〜11月に指定、2028年4月ごろ運用開始を想定していると報じられています。",
+          "大阪にも南海トラフ地震のリスクがあるのは事実で、大阪自身の防災課題として対策が必須です。要件が首都直下地震の想定区域の外を求める趣旨は、首都と同時に機能停止しない場所であることです。",
+          "整備費用の全体像は現時点で未確定で、今後の基本方針や個別計画、国会の予算審議で決まります。未確定なのは賛否双方同じ条件です。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "判定所61件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/taian.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと114日　指定と特別区の手順を並べました",
+        "body": [
+          "2026年11月26日に協定書案が決定し、2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票が行われます。その後、2027年6月以降に副首都の申し出受付、同年10〜11月に指定の想定です。2028年4月から連携協約で副首都として始動し、賛成の場合は2031年1月1日に特別区が設置されます。日程には予定と見通しが含まれます。副首都指定と特別区は別の手続きです。",
+          "4つの特別区は、淀川区（人口526,548人・区議13人・職員約2,400人）、北区（710,023人・17人・約3,100人）、中央区（678,219人・18人・約3,300人）、天王寺区（892,745人・22人・約4,000人）で、合計人口2,807,535人、区議70人、職員約12,800人です。人口は府・市資料、職員は協定書案の目安です。"
+        ],
+        "links": [
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          },
+          {
+            "label": "住民投票のページ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/vote.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます　他市・暮らし・国費",
+        "body": [
+          "今回の住民投票と特別区の対象は大阪市だけです。副首都の枠組みでは府全体が指定対象になりますが、堺市など他市の住民サービスや税金が今回の案で直接変わることはありません。",
+          "窓口は今の24区役所の場所で続きます。広域の防災や成長戦略の司令塔を一本化し、万博後の成長投資や非常時の安心につなげる狙いです。具体的な整備事業や国費配分は未確定です。",
+          "整備費用の全体像は現時点で未確定です。今後の基本方針や個別計画、国会の予算審議で決まります。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "応援サイトのトップ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/"
+          }
+        ]
+      }
+    ]
+  },
  {
    "no": 6,
    "slug": "yukan6",
