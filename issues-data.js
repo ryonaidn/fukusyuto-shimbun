@@ -10,6 +10,148 @@
 //   6. index.html / reader.html の静的フォールバック動画も最新号に差し替える
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
+  {
+    "no": 10,
+    "date": "2026年12月19日（土）",
+    "dateISO": "2026-12-19",
+    "edition": "朝刊・全5ページ",
+    "headline": "税金は、どこへ行く？",
+    "sub": "個人市民税は特別区へ、75.1％試算が戻る、あと113日",
+    "pdf": "issues/no10.pdf",
+    "video": {
+      "no": 157,
+      "title": "副首都新聞 第10号 新聞解説 ― 税金は、どこへ行く？",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-10.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-10-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-157"
+    },
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "税金は、どこへ行く？",
+        "img": "issues/no10-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "「吸い上げ」は起きる？",
+        "img": "issues/no10-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "試算はどこまで？　前提と限界を正直に書く",
+        "img": "issues/no10-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと113日　お財布を数える",
+        "img": "issues/no10-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます",
+        "img": "issues/no10-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "税金は、どこへ行く？　お財布の分け方",
+        "body": [
+          "個人市民税は住んでいる特別区へ納めます。固定資産税や法人市民税は大阪府が受け取り、その75.1％（2023〜2025年度平均の試算）が特別区財政調整交付金として4区へ戻ります。残る24.9％（試算）は消防や水道など広域の仕事へ回ります。",
+          "調整前の人口1人当たり税収は最大約2.3倍の差（試算）。府が間に入って配り直し、最大約1.1倍まで縮める設計が法定協議会で了承されています。",
+          "住民投票は2027年4月11日（予定）。2026年12月19日からあと113日です。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "「吸い上げ」は起きる？　財政調整と財産の分け方",
+        "body": [
+          "交付金は法律上、特別区にしか配れないため、他の市町村へ吸い上げられる仕組みではありません。",
+          "一般会計等の財産計12兆6,088億円のうち、8兆9,617億円は4特別区と広域連合へ、3兆6,471億円は府へ。事業会計2兆1,155億円は府へ引き継ぎ、市債はほぼ全額を府が引き継いで返済費用を事務分担に応じて分け合います。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "試算はどこまで？　前提と限界を正直に書く",
+        "body": [
+          "府市の試算は特別区設置時の成長率を市存続より約1％高く置いており、副首都推進局自身が根拠を持ち合わせていないと説明した報道もあります。試算は前提ならこうなるという条件付き計算で、将来の保証ではありません。",
+          "2020年案の初期コスト1,340億円や大阪メトロ配当71億円前提と、2026年案の初期コスト約624億円・毎年約80億円（試算）を混同しないことが大事です。IR納付金は特別区と市存続の両方に計上されています。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと113日　お財布の数字を並べました",
+        "body": [
+          "2026年11月26日に協定書案が決定し、2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票が行われます。賛成の場合は2031年1月1日に特別区が設置されます。日程には予定と見通しが含まれます。",
+          "財政調整では府に移った税の75.1％が特別区側へ配分される試算です（2023〜2025年度平均）。初期コストは624億円で約9割はシステム改修、庁舎の新築はありません。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます　住民税・区の差・料金",
+        "body": [
+          "住民税の税率そのものは法律と条例で決まるため、制度変更の当日に自動で上がる仕組みではありません。将来の変更には特別区議会の議決が必要です。",
+          "調整前は人口1人当たり最大約2.3倍の差（試算）がありますが、75.1％（試算）の財政調整交付金で最大約1.1倍まで縮める設計です。",
+          "水道料金や市営交通の料金が制度変更でどうなるかは、現時点で決まっていません。未確定なことは未確定と書きます。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      }
+    ]
+  },
  {
    "no": 7,
    "slug": "yukan7",
