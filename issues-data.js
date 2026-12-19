@@ -10,6 +10,118 @@
 //   6. index.html / reader.html の静的フォールバック動画も最新号に差し替える
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
+ {
+   "no": 8,
+   "slug": "yukan8",
+   "label": "夕刊 第7号",
+   "date": "2026年12月19日（土）",
+   "dateISO": "2026-12-19",
+   "edition": "夕刊・全5ページ",
+   "headline": "税金は、暮らしへ",
+   "sub": "75.1％が特別区側へ、24.9％は広域の仕事へ、あと113日",
+   "pdf": "issues/yukan8.pdf",
+   "video": null,
+   "pages": [
+     {
+       "label": "1面",
+       "kicker": "一面",
+       "headline": "税金は、暮らしへ",
+       "img": "issues/yukan8-1.jpg"
+     },
+     {
+       "label": "2面",
+       "kicker": "特集",
+       "headline": "お財布の分け方　75.1％が特別区側へ",
+       "img": "issues/yukan8-2.jpg"
+     },
+     {
+       "label": "3面",
+       "kicker": "検証",
+       "headline": "吸い上げは起きる？　試算の前提を開示して点検を受ける",
+       "img": "issues/yukan8-3.jpg"
+     },
+     {
+       "label": "4面",
+       "kicker": "数字と段取り",
+       "headline": "あと113日　お財布を数える",
+       "img": "issues/yukan8-4.jpg"
+     },
+     {
+       "label": "5面",
+       "kicker": "読みもの",
+       "headline": "ぐるりん夕刊だよ",
+       "img": "issues/yukan8-5.jpg"
+     }
+   ],
+   "articles": [
+     {
+       "kicker": "一面",
+       "headline": "税金は、暮らしへ　75.1％が特別区側へ",
+       "body": [
+         "朝刊第10号「税金は、どこへ行く？」を受けて、夕刊第8号はお財布で読む。財政調整では75.1％が特別区側へ配られる試算で、残る24.9％は府に残り、消防・水道など広域の仕事へ使われる。",
+         "暮らしは4つの特別区、広域は府。住民投票は2027年4月11日（予定）で、あと113日。"
+       ],
+       "links": [
+         {
+           "label": "応援サイトの新聞タブ",
+           "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+         }
+       ]
+     },
+     {
+       "kicker": "特集",
+       "headline": "お財布の分け方　仕事とお財布を役割で分ける",
+       "body": [
+         "福祉・教育・子育てなど身近な仕事は4つの特別区が担い、財源は財政調整交付金で平準化される。試算（2023〜2025年度平均）では府税化した税の75.1％が特別区側へ配られ、24.9％は府に残って消防・水道・都市計画など広域へ。区議は合計70人、職員配置の目安は約12,800人だ。"
+       ],
+       "links": [
+         {
+           "label": "Q&A 110件",
+           "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+         }
+       ]
+     },
+     {
+       "kicker": "検証",
+       "headline": "吸い上げは起きる？　前提を開示して返す",
+       "body": [
+         "75.1％は2023〜2025年度平均をもとにした試算で、確定した配分率ではない。国費の全体像も現時点で未確定だ。連携協約は地方自治法第252条の2に基づく法制度だが、片方が予算を通さなければ中身が空洞化するリスクもある。協約は入口、特別区は土台だ。"
+       ],
+       "links": [
+         {
+           "label": "判定所",
+           "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/claim.html"
+         }
+       ]
+     },
+     {
+       "kicker": "数字と段取り",
+       "headline": "あと113日　段取りとサイトの数字",
+       "body": [
+         "住民投票は2027年4月11日（予定）で、あと113日。2027年2月に府・市両議会で審議し、賛成なら2028年に副首都として始動、2031年1月1日に特別区を設置する。応援サイトは動画158本、ポッドキャスト78回まで積み上がっている。大阪の天気は今夜曇りで夜10℃前後・遅く弱い雨、明日20日は弱い雨で最高10℃・最低6℃・降水確率70％（weather.com、19日夕方確認）。"
+       ],
+       "links": [
+         {
+           "label": "応援サイトの新聞タブ",
+           "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+         }
+       ]
+     },
+     {
+       "kicker": "読みもの",
+       "headline": "ぐるりん夕刊だよ　休憩室と明日の朝刊予告",
+       "body": [
+         "夕刊はカラー多め・写真多めで心を動かす未来を語り、朝刊は数字と段取りを読む。号数は朝刊と通しにせず「夕刊 第N号」で数える。休憩室ではぐるりん先生動画が全69本公開中。明日の朝刊第11号「「大阪都」には、変わらない」は6時、夕刊は17時発行。"
+       ],
+       "links": [
+         {
+           "label": "休憩室",
+           "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/breakroom.html"
+         }
+       ]
+     }
+   ]
+ },
   {
     "no": 10,
     "date": "2026年12月19日（土）",
