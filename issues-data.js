@@ -10,6 +10,148 @@
 //   6. index.html / reader.html の静的フォールバック動画も最新号に差し替える
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
+  {
+    "articles": [
+      {
+        "body": [
+          "住民投票で問われるのは、特別区設置協定書への賛否です。可決しても、すぐに「大阪都」にはならず、大阪府のままです。名称変更は自動ではなく、議会の議決と国会の承認による別の手続きで、今回の住民投票とは別です。",
+          "住所の原則は「特別区名＋今の行政区名＋今の町名」で、例は「大阪市浪速区日本橋」から「中央区浪速日本橋」へ。窓口も今の24区役所で続きます。",
+          "住民投票は2027年4月11日（予定）。2026年12月20日からあと112日です。"
+        ],
+        "headline": "「大阪都」には、変わらない　大阪府のまま",
+        "kicker": "一面",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "body": [
+          "引っ越しは不要で、家も今の場所のままです。住所表記の原則は「特別区名＋今の行政区名＋今の町名」で、特別区名と行政区名が同じ場合や西区など、一部に例外があります。町名の正式決定前には、住民の意見を聞く手続きが協定書案に盛り込まれています。",
+          "今の24行政区は地域自治区として残り、事務所は今の区役所のまま使えます。免許証や銀行口座、マイナンバーカードなど、個別の住所変更手続きが必要かどうかは現時点で未確定です。"
+        ],
+        "headline": "住所の書き方　変わらない暮らしの場所",
+        "kicker": "特集",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "body": [
+          "東京都の北区長らから、避難情報などで混同の恐れがあるとして再考の要請が出た経緯があります。一方で2026年の協定書案では、北区・中央区という名称が維持されました。",
+          "東京23区の権限は一般市と保健所設置市が中心で、大阪の4特別区は中核市をベースに身近な事務も担います。財政調整は東京が区55.1％・都44.9％の固定割合、大阪は特別区75.1％・府24.9％（2023〜2025年度平均の試算）です。規模も大阪4区は52万6,548人〜89万2,745人、東京23区は約6.9万人〜約92.9万人と違います。"
+        ],
+        "headline": "東京と、同じ？　北区・中央区と権限の違い",
+        "kicker": "検証",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "body": [
+          "2026年11月26日に協定書案が決定し、2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票が行われます。賛成の場合は2031年1月1日に特別区が設置されます。日程には予定と見通しが含まれます。",
+          "4特別区の人口合計は2,807,535人、区議は合計70人、職員配置の目安は約12,800人です。今の24区は地域自治区として残り、窓口は今の場所で続きます。"
+        ],
+        "headline": "あと112日　名前と住所の数字を並べました",
+        "kicker": "数字と段取り",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "body": [
+          "今の区名は消えません。引っ越しは不要で家も今の場所のまま、原則は「特別区名＋今の行政区名＋今の町名」で今の区名も住所に残ります。",
+          "附則で勝手に「大阪都」にはなりません。可決直後は大阪府のままで、名称変更は議会の議決と国会の承認による別の手続きです。",
+          "免許証や銀行口座などの個別の住所変更手続きが必要かどうかは、現時点で未確定です。制度が確定したあと、行政から案内されます。"
+        ],
+        "headline": "気になる問いに答えます　区名・附則・住所変更",
+        "kicker": "読みもの",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      }
+    ],
+    "date": "2026年12月20日（日）",
+    "dateISO": "2026-12-20",
+    "edition": "朝刊・全5ページ",
+    "headline": "「大阪都」には、変わらない",
+    "no": 11,
+    "pages": [
+      {
+        "headline": "「大阪都」には、変わらない",
+        "img": "issues/no11-1.jpg",
+        "kicker": "一面",
+        "label": "1面"
+      },
+      {
+        "headline": "住所の書き方　変わらない暮らしの場所",
+        "img": "issues/no11-2.jpg",
+        "kicker": "特集",
+        "label": "2面"
+      },
+      {
+        "headline": "東京と、同じ？　北区・中央区と権限の違い",
+        "img": "issues/no11-3.jpg",
+        "kicker": "検証",
+        "label": "3面"
+      },
+      {
+        "headline": "あと112日　名前を数える",
+        "img": "issues/no11-4.jpg",
+        "kicker": "数字と段取り",
+        "label": "4面"
+      },
+      {
+        "headline": "気になる問いに答えます",
+        "img": "issues/no11-5.jpg",
+        "kicker": "読みもの",
+        "label": "5面"
+      }
+    ],
+    "pdf": "issues/no11.pdf",
+    "sub": "可決しても大阪府のまま、住所に今の区名が残る、あと112日",
+    "video": {
+      "no": 160,
+      "title": "副首都新聞 第11号 新聞解説 ― 「大阪都」には、変わらない",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-11.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-11-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-160"
+    }
+  },
  {
    "no": 8,
    "slug": "yukan8",
