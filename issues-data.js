@@ -11,6 +11,118 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 9,
+    "slug": "yukan9",
+    "label": "夕刊 第9号",
+    "date": "2026年12月20日（日）",
+    "dateISO": "2026-12-20",
+    "edition": "夕刊・全5ページ",
+    "headline": "待つだけでは、進まない",
+    "sub": "国民民主大阪が反対を正式表明、協定書案は決まった、あと112日",
+    "pdf": "issues/yukan9.pdf",
+    "video": null,
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "待つだけでは、進まない",
+        "img": "issues/yukan9-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "特別市と、特別区　副首都化には賛成という声が出た",
+        "img": "issues/yukan9-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "反対の理由を点検　特別市との違いを分けて見る",
+        "img": "issues/yukan9-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと112日　進み方を数える",
+        "img": "issues/yukan9-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ",
+        "img": "issues/yukan9-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "待つだけでは、進まない　協定書案は決まった",
+        "body": [
+          "国民民主党大阪府連は19日、大阪都構想への反対方針を正式に表明した。副首都化には賛成し、特別市の制度化と副首都要件への追加を求める声明だ。特別市は制度化を求める段階で、特別区設置協定書案は2026年11月26日に決まっている。",
+          "暮らしは4つの特別区、広域は府。住民投票は2027年4月11日（予定）で、あと112日。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "特別市と、特別区　決まっている案と、これからの案",
+        "body": [
+          "特別市は、国民民主大阪の声明が制度化を求めている段階の案だ。対して特別区は協定書案が決まり、区議は合計70人、職員配置の目安は約12,800人まで示されている。2027年2月に府・市両議会で審議し、住民投票は2027年4月11日（予定）。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "反対の理由を点検　進み具合で答える",
+        "body": [
+          "反対の動きも事実として正確に書き、賛成の立場から意味づける。連携協約は地方自治法第252条の2に基づく法制度だが、片方が予算を通さなければ中身が空洞化するリスクもある。協約は入口、特別区は土台だ。財政調整75.1％は2023〜2025年度平均の試算である。"
+        ],
+        "links": [
+          {
+            "label": "判定所",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/claim.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと112日　段取りとサイトの数字",
+        "body": [
+          "住民投票は2027年4月11日（予定）で、あと112日。2027年2月に府・市両議会で審議し、賛成なら2028年に副首都として始動、2031年1月1日に特別区を設置する。応援サイトは動画161本、ポッドキャスト78回まで積み上がっている。大阪の天気は今夜早い時間に雨で最低6℃、明日21日は晴れ時々曇りで最高12℃・最低2℃・降水確率10％（weather.com、20日夕方確認）。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ　休憩室と明日の朝刊予告",
+        "body": [
+          "夕刊はカラー多め・写真多めで心を動かす未来を語り、朝刊は数字と段取りを読む。号数は朝刊と通しにせず「夕刊 第N号」で数える。休憩室ではぐるりん先生動画が全74本公開中。明日の朝刊第12号「3度目の住民投票、何が変わった？」は6時、夕刊は17時発行。"
+        ],
+        "links": [
+          {
+            "label": "休憩室",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/breakroom.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "articles": [
       {
         "body": [
