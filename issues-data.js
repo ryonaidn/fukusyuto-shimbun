@@ -11,6 +11,147 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 12,
+    "date": "2026年12月21日（月）",
+    "dateISO": "2026-12-21",
+    "edition": "朝刊・全5ページ",
+    "headline": "3度目の住民投票、何が変わった？",
+    "sub": "副首都法の成立、協定書の設計は新しく、投票率に下限はない、あと111日",
+    "pdf": "issues/no12.pdf",
+    "video": {
+      "no": 163,
+      "title": "副首都新聞 第12号 新聞解説 ― 3度目の住民投票、何が変わった？",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-12.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-12-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-163"
+    },
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "3度目の住民投票、何が変わった？",
+        "img": "issues/no12-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "変わったこと　2020年案からの違い",
+        "img": "issues/no12-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "疑問に答える　3度目と進め方",
+        "img": "issues/no12-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと111日　票を数える",
+        "img": "issues/no12-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます",
+        "img": "issues/no12-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "3度目の住民投票、何が変わった？　副首都法が土台に",
+        "body": [
+          "2015年・2020年に続き、住民投票は3度目になる。大都市法には投票回数や冷却期間の定めはない。今回は国の副首都法の成立を受け、協定書に「大阪がめざす副首都像」が書き込まれた。中身は過去2回と大きく違う。",
+          "投票率に下限はなく、有効投票の過半数で決まる。住民投票は2027年4月11日（予定）で、2026年12月21日からあと111日。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "変わったこと　2020年案からの違いを並べる",
+        "body": [
+          "協定書の「その他」に「大阪がめざす副首都像」と「成長の果実を特別区の住民に還元する」が書き込まれた。2028年4月から特別区設置までは、つなぎ連携協約で先行して歩調を合わせる段取りだ。",
+          "初期コスト試算は約624億円（システム改修561億円・庁舎48億円・移転5億円）、毎年約80億円。2020年案の試算（初期241億円・年30億円）とは前提が違い、物価高や人件費、システム規模の拡大を反映している。変わらない基本線は4特別区と24の窓口だ。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "疑問に答える　3度目と進め方の疑問",
+        "body": [
+          "2020年の否決後に「3度目はない」という趣旨の知事発言があったのは事実だ。その後、2025年の自維合意、2026年の出直しダブル選、副首都法の成立という経緯を経て、今回は「最後の機会」と位置づけられた。",
+          "法定協議会は2026年6月から11月26日までの16回・約5カ月で、2020年案の約3年より短いのは事実だ。過去2回の蓄積の上に立つ点と、公明・自民の両会派が参加を見送った経緯もあわせて書く。現行法に政令市へ戻す手続きはない重みも正面から記す。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと111日　票と成立要件を数える",
+        "body": [
+          "成立要件は投票率の下限なし・有効投票の過半数。2015年は賛成694,844・反対705,585（差10,741票、投票率66.83％）、2020年は賛成675,829・反対692,996（差17,167票、投票率62.35％）で否決された（大阪市選管公表）。",
+          "2026年11月26日に協定書案が決定し、2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票が行われる。賛成の場合は2031年1月1日に特別区が設置される。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます　投票率・投票用紙・対案",
+        "body": [
+          "投票率が低くても決まる。大都市法に投票率の下限はなく、有効投票の過半数で決まる。",
+          "投票用紙は協定書への賛否を問う形で、2020年は「大阪市を廃止し特別区を設置することについて」だった。今回の正式な文言は手続きの中で決まり、現時点で未確定だ。",
+          "大阪会議は2015年に3回開かれ2019年に廃止条例が可決された。総合区は2019年に方針転換し、2020年11月に白紙撤回が明言された。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 9,
     "slug": "yukan9",
     "label": "夕刊 第9号",
@@ -267,7 +408,7 @@ const ISSUES = [
  {
    "no": 8,
    "slug": "yukan8",
-   "label": "夕刊 第7号",
+   "label": "夕刊 第8号",
    "date": "2026年12月19日（土）",
    "dateISO": "2026-12-19",
    "edition": "夕刊・全5ページ",
