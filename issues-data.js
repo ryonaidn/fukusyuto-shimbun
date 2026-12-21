@@ -11,6 +11,146 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 13,
+    "date": "2026年12月22日（火）",
+    "dateISO": "2026-12-22",
+    "edition": "朝刊・全5ページ",
+    "headline": "「成長の果実」は、どう暮らしに返る？",
+    "sub": "協定書案に住民還元を明記、試算は前提つき、あと110日",
+    "pdf": "issues/no13.pdf",
+    "video": {
+      "no": 166,
+      "title": "副首都新聞 第13号 新聞解説 ― 「成長の果実」は、どう暮らしに返る？",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-13.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-13-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-166"
+    },
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "「成長の果実」は、どう暮らしに返る？",
+        "img": "issues/no13-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "広域で稼ぎ、身近で使う",
+        "img": "issues/no13-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "前提を並べる　試算とIRの疑問",
+        "img": "issues/no13-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと110日　還元を数える",
+        "img": "issues/no13-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます",
+        "img": "issues/no13-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "「成長の果実」は、どう暮らしに返る？　協定書案に明記",
+        "body": [
+          "広域の成長は府が担い、身近な暮らしは特別区が担う。協定書案第8項「その他必要な事項」には「成長の果実を特別区の住民に還元する」と明記された。稼ぐ側と使う側を分けるのが設計の狙いだ。",
+          "財政調整の試算は75.1％（2023〜2025年度平均をもとにした試算）で、前提つきで読む。住民投票は2027年4月11日（予定）で、2026年12月22日からあと110日。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "広域で稼ぎ、身近で使う　インフラ・メトロ・財源",
+        "body": [
+          "なにわ筋線や淀川左岸線など市域を越える事業は府が一元化して進める設計だ。大阪メトロの株式は「市民が築いた財産」として4特別区で等分して引き継ぎ、運賃は会社が手続きで決めるため自動変動しない。",
+          "特別区の財源は法人市民税や固定資産税などの75.1％を特別区財政調整交付金として配る設計で、2023〜2025年度平均をもとにした試算だ。2025年万博の一般来場は約2,558万人、黒字見込みは最大約370億円の試算である。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "前提を並べる　試算は甘い？IR頼み？",
+        "body": [
+          "成長率約1％上乗せの試算について、副首都推進局自身が「根拠を持ち合わせていない」と説明した報道もある。試算は条件付きの計算で将来の保証ではない。",
+          "IRからの納付金（年約650億円規模とされる試算）は特別区の場合と市存続の場合の両方に計上されている。試算の差はIRの有無ではなく成長率などの前提から生じる。効果額の内訳は公表され議会でも質疑が行われているが、市民に分かりやすく届ける課題は残る。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと110日　財産と市債の分け方を数える",
+        "body": [
+          "一般会計等の財産は計12兆6,088億円で、うち8兆9,617億円を4区と広域連合、3兆6,471億円を府が承継する。事業会計2兆1,155億円は府、メトロ株は4区等分だ。市債残高2兆7,569億円はほぼ全額を府が引き継ぎ、返済費用は事務分担に応じて分け合う。",
+          "2026年11月26日に協定書案が決定し、2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票が行われる。賛成の場合は2031年1月1日に特別区が設置される。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます　運賃・予算・恩恵",
+        "body": [
+          "地下鉄の運賃は自動的には上がらない。大阪メトロは2018年に民営化済みで運行の担い手は変わらず、運賃は会社が手続きで決める。",
+          "暮らしの予算は、身近な仕事を特別区が担い財政調整交付金75.1％（試算）で財源を配る設計だ。万博やIRの恩恵は広域の税収や経済効果が府の財源と交付金を通じて各区へ回る設計だが、試算は前提次第で変動する。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 10,
     "slug": "yukan10",
     "label": "夕刊 第10号",
