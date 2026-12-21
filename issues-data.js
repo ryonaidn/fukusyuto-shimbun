@@ -11,6 +11,118 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 10,
+    "slug": "yukan10",
+    "label": "夕刊 第10号",
+    "date": "2026年12月21日（月）",
+    "dateISO": "2026-12-21",
+    "edition": "夕刊・全5ページ",
+    "headline": "暮らしは、近くなる",
+    "sub": "保健所は4区それぞれに、市営住宅も続く、あと111日",
+    "pdf": "issues/yukan10.pdf",
+    "video": null,
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "暮らしは、近くなる",
+        "img": "issues/yukan10-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "保健所と、市営住宅　今日の一枚絵2枚で伝えた",
+        "img": "issues/yukan10-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "暮らしの心配に答える　保健所も住宅も、続いていく",
+        "img": "issues/yukan10-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと111日　進み方を数える",
+        "img": "issues/yukan10-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ",
+        "img": "issues/yukan10-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "暮らしは、近くなる　保健所は4区それぞれに",
+        "body": [
+          "応援サイトは21日、一枚絵2枚を追加した。「保健所は、4つの特別区それぞれに」と「市営住宅は、特別区営住宅として続く」だ。身近な暮らしは特別区、広域は府。",
+          "窓口は今の24区役所で続き、住所に今の区名が残る。住民投票は2027年4月11日（予定）で、あと111日。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "保健所と、市営住宅　暮らしの窓口が近くなる",
+        "body": [
+          "保健所の仕事は、住民に身近な特別区が担い、4つの特別区それぞれに保健所が置かれる。市営住宅は特別区営住宅として続いていく。引っ越しは不要で、窓口も今の24区役所で続く。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "暮らしの心配に答える　窓口と住所で答える",
+        "body": [
+          "窓口は今の24区役所で続き、住所の原則は「特別区名＋今の行政区名＋今の町名」で今の区名が残る。連携協約は地方自治法第252条の2に基づく法制度だが、片方が予算を通さなければ中身が空洞化するリスクもある。財政調整75.1％は2023〜2025年度平均の試算である。"
+        ],
+        "links": [
+          {
+            "label": "判定所",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/claim.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと111日　段取りとサイトの数字",
+        "body": [
+          "住民投票は2027年4月11日（予定）で、あと111日。2027年2月に府・市両議会で審議し、賛成なら2028年に副首都として始動、2031年1月1日に特別区を設置する。応援サイトは動画164本、ポッドキャスト78回まで積み上がっている。大阪の天気は今夜晴れ時々曇りで最低2℃・降水確率10％、明日22日は晴れで最高14℃・最低3℃・降水確率10％（weather.com、21日夕方確認）。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ　休憩室と明日の朝刊予告",
+        "body": [
+          "夕刊はカラー多め・写真多めで心を動かす未来を語り、朝刊は数字と段取りを読む。号数は朝刊と通しにせず「夕刊 第N号」で数える。休憩室ではぐるりん先生動画が全79本公開中。明日の朝刊は6時、夕刊は17時発行。"
+        ],
+        "links": [
+          {
+            "label": "休憩室",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/breakroom.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 12,
     "date": "2026年12月21日（月）",
     "dateISO": "2026-12-21",
