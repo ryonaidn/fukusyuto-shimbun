@@ -11,6 +11,118 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 11,
+    "slug": "yukan11",
+    "label": "夕刊 第11号",
+    "date": "2026年12月22日（火）",
+    "dateISO": "2026-12-22",
+    "edition": "夕刊・全5ページ",
+    "headline": "安心は、続いていく",
+    "sub": "介護保険は4区共同、国保は府と特別区で、あと110日",
+    "pdf": "issues/yukan11.pdf",
+    "video": null,
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "安心は、続いていく",
+        "img": "issues/yukan11-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "介護保険と、国民健康保険　今日の一枚絵2枚で伝えた",
+        "img": "issues/yukan11-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "安心の心配に答える　介護も医療も、続いていく",
+        "img": "issues/yukan11-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと110日　進み方を数える",
+        "img": "issues/yukan11-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ",
+        "img": "issues/yukan11-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "安心は、続いていく　介護保険は4区共同で",
+        "body": [
+          "応援サイトは22日、一枚絵2枚を追加した。「介護保険は、4つの特別区が共同で」と「国民健康保険は、府と特別区で分担」だ。介護の安心は4区で支え、医療の安心は府と特別区で支える。",
+          "窓口は24か所そのままで、相談は今の場所で続く。住民投票は2027年4月11日（予定）で、あと110日。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "介護保険と、国民健康保険　安心を支える分け方",
+        "body": [
+          "介護保険は4つの特別区共同の広域連合で実施し、保険料の仕組みを4区共通で運営する。国民健康保険は財政運営を大阪府、資格管理や賦課・徴収の実務を身近な特別区が担い、府内統一の基準で運営する。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "安心の心配に答える　バラバラにならない形",
+        "body": [
+          "介護保険は4区共通、国民健康保険は府内統一の基準で、住む区で差が出ない形だ。連携協約は地方自治法第252条の2に基づく法制度だが、片方が予算を通さなければ中身が空洞化するリスクもある。財政調整75.1％は2023〜2025年度平均の試算である。"
+        ],
+        "links": [
+          {
+            "label": "判定所",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/claim.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと110日　段取りとサイトの数字",
+        "body": [
+          "住民投票は2027年4月11日（予定）で、あと110日。2027年2月に府・市両議会で審議し、賛成なら2028年に副首都として始動、2031年1月1日に特別区を設置する。応援サイトはぐるりん先生動画84本、ポッドキャスト78回まで積み上がっている。大阪の天気は今夜曇りのち晴れで最低4℃・降水確率10％、明日23日は午後から雨で最高14℃・最低8℃・降水確率60％（weather.com、22日夕方確認）。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ　休憩室と明日の朝刊予告",
+        "body": [
+          "夕刊はカラー多め・写真多めで心を動かす未来を語り、朝刊は数字と段取りを読む。号数は朝刊と通しにせず「夕刊 第N号」で数える。休憩室ではぐるりん先生動画が全84本公開中。明日の朝刊は6時、夕刊は17時発行。"
+        ],
+        "links": [
+          {
+            "label": "休憩室",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/breakroom.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 13,
     "date": "2026年12月22日（火）",
     "dateISO": "2026-12-22",
