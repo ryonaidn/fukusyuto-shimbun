@@ -11,6 +11,146 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 14,
+    "date": "2026年12月23日（水）",
+    "dateISO": "2026-12-23",
+    "edition": "朝刊・全5ページ",
+    "headline": "4つの特別区と24の窓口、線引きの中身を見る",
+    "sub": "24区は地域自治区に、窓口は今の場所、あと109日",
+    "pdf": "issues/no14.pdf",
+    "video": {
+      "no": 169,
+      "title": "副首都新聞 第14号 新聞解説 ― 4つの特別区と24の窓口、線引きの中身を見る",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-14.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-14-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-169"
+    },
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "4つの特別区と24の窓口、線引きの中身を見る",
+        "img": "issues/no14-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "4区はどう違う　定数・職員・庁舎の配置",
+        "img": "issues/no14-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "心配に答える　窓口とバラバラの疑問",
+        "img": "issues/no14-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと109日　線引きを数える",
+        "img": "issues/no14-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます",
+        "img": "issues/no14-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "4つの特別区と24の窓口、線引きの中身を見る　24の窓口は残る",
+        "body": [
+          "協定書案の4特別区は淀川区・北区・中央区・天王寺区。今の24行政区は地域自治区として残り、事務所は今の区役所のまま。決める単位と窓口を分けるのが設計の狙いだ。区長と区議会は選挙で選び、身近な予算を地域で決める。",
+          "住民票・戸籍・福祉・子育ての窓口は今の24区役所に残る。住民投票は2027年4月11日（予定）で、2026年12月23日からあと109日。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "4区はどう違う　定数・職員・庁舎の配置",
+        "body": [
+          "4特別区の人口は53万〜89万人ほどで合計2,807,535人。区議定数は淀川13人・北17人・中央18人・天王寺22人で合計70人、職員配置の目安は約12,800人（業務増760人・効率化減140人で差引620人増の試算）。",
+          "新庁舎は建てず既存庁舎を使う。北区と中央区は区域内の既存庁舎で足り、淀川区と天王寺区は不足分（各約1万3千平方メートル見込み）を中之島庁舎で確保する計画で、将来の庁舎のあり方を区長や区議会に拘束しない注記もある。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "心配に答える　窓口が遠くなる？バラバラになる？",
+        "body": [
+          "住民票・戸籍・印鑑登録・福祉・子育ての窓口は今の24区役所（地域自治区の事務所）に残る。保健所は今の市1か所から各特別区に1か所ずつへ、児童相談所も特別区が担う設計だ。",
+          "介護保険は4区共同の広域連合で保険料の仕組みを共通にし、国民健康保険は財政運営を大阪府・実務を特別区が担う。具体的な保険料額は現時点で未確定。財政調整交付金75.1％（2023〜2025年度平均の試算）も区ごとの差を抑える設計だ。地域協議会の運用や中之島庁舎との二拠点の分かりにくさは課題として残る。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと109日　窓口と庁舎の置き方を数える",
+        "body": [
+          "淀川区は人口526,548人・区議13人・職員約2,400人、北区は710,023人・17人・約3,100人、中央区は678,219人・18人・約3,300人、天王寺区は892,745人・22人・約4,000人。合計は人口2,807,535人、区議70人、職員約12,800人だ。",
+          "2026年11月26日に協定書案が決定し、2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票が行われる。賛成の場合は2031年1月1日に特別区が設置される。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます　区名・中之島・保険料",
+        "body": [
+          "北区・中央区の名前は協定書案では維持する整理で、東京都北区長から再考の要請があった。正式に決まるのは住民投票で可決されてからだ。普段の手続きは今の24区役所のままで、中之島庁舎は本庁側の執務スペース不足分の計画だ。",
+          "ごみ収集は特別区が継続して担い民営化の定めはない。介護保険は4区共同、国保は府が財政運営。具体的な保険料額は現時点で未確定だ。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 11,
     "slug": "yukan11",
     "label": "夕刊 第11号",
