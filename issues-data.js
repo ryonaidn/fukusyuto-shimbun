@@ -11,6 +11,118 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 12,
+    "slug": "yukan12",
+    "label": "夕刊 第12号",
+    "date": "2026年12月23日（水）",
+    "dateISO": "2026-12-23",
+    "edition": "夕刊・全5ページ",
+    "headline": "学びと相談は、身近に",
+    "sub": "図書館は特別区が引き継ぐ、児童相談所も身近に、あと109日",
+    "pdf": "issues/yukan12.pdf",
+    "video": null,
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "学びと相談は、身近に",
+        "img": "issues/yukan12-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "図書館と、児童相談所　今日の一枚絵2枚で伝えた",
+        "img": "issues/yukan12-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "学びの心配に答える　図書館も相談も、身近に",
+        "img": "issues/yukan12-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと109日　進み方を数える",
+        "img": "issues/yukan12-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ",
+        "img": "issues/yukan12-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "学びと相談は、身近に　図書館は特別区が引き継ぐ",
+        "body": [
+          "応援サイトは23日、一枚絵2枚を追加した。「図書館は、特別区が引き継ぐ」と「児童相談所は、特別区が担う」だ。学びの場所も子どもの相談も、身近な特別区で支える。",
+          "窓口は24か所そのままで、相談は今の場所で続く。住民投票は2027年4月11日（予定）で、あと109日。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "図書館と、児童相談所　身近で支える分け方",
+        "body": [
+          "図書館は特別区が引き継ぎ、いつもの場所で本と出会える。大阪府立図書館は大阪府の施設のまま、広い範囲の読書を支える。児童相談所は保健所や保育などと並ぶ身近な事務として特別区が担い、相談先が地域の単位でそろう。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "学びの心配に答える　なくならない形",
+        "body": [
+          "図書館は特別区が引き継ぎ、児童相談所も特別区が担う。連携協約は地方自治法第252条の2に基づく法制度だが、片方が予算を通さなければ中身が空洞化するリスクもある。財政調整75.1％は2023〜2025年度平均の試算である。"
+        ],
+        "links": [
+          {
+            "label": "判定所",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/claim.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと109日　段取りとサイトの数字",
+        "body": [
+          "住民投票は2027年4月11日（予定）で、あと109日。2027年2月に府・市両議会で審議し、賛成なら2028年に副首都として始動、2031年1月1日に特別区を設置する。応援サイトはぐるりん先生動画89本、ポッドキャスト78回まで積み上がっている。大阪の天気は今夜雨で最低8℃・降水確率100％、明日24日は晴れ時々曇りで最高15℃・最低7℃・降水確率10％（weather.com、23日夕方確認）。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ　休憩室と明日の朝刊予告",
+        "body": [
+          "夕刊はカラー多め・写真多めで心を動かす未来を語り、朝刊は数字と段取りを読む。号数は朝刊と通しにせず「夕刊 第N号」で数える。休憩室ではぐるりん先生動画が全89本公開中。明日の朝刊は6時、夕刊は17時発行。"
+        ],
+        "links": [
+          {
+            "label": "休憩室",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/breakroom.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 14,
     "date": "2026年12月23日（水）",
     "dateISO": "2026-12-23",
