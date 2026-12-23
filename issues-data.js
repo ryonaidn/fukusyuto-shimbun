@@ -11,6 +11,146 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 15,
+    "date": "2026年12月24日（木）",
+    "dateISO": "2026-12-24",
+    "edition": "朝刊・全5ページ",
+    "headline": "財産12.6兆円、借金2.7兆円。行き先は表で決まっている",
+    "sub": "財産の約7割は特別区側へ、市債は府が一括承継、あと108日",
+    "pdf": "issues/no15.pdf",
+    "video": {
+      "no": 172,
+      "title": "副首都新聞 第15号 新聞解説 ― 財産12.6兆円、借金2.7兆円。行き先は表で決まっている",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-15.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-15-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-172"
+    },
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "財産12.6兆円、借金2.7兆円。行き先は表で決まっている",
+        "img": "issues/no15-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "お金の仕分け表　財産の行き先を並べる",
+        "img": "issues/no15-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "借金だけ残る？　市債2.7兆円の疑問",
+        "img": "issues/no15-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと108日　仕分けを数える",
+        "img": "issues/no15-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます",
+        "img": "issues/no15-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "財産12.6兆円、借金2.7兆円。行き先は表で決まっている　市債は府が一括承継",
+        "body": [
+          "一般会計などの財産は計12兆6,088億円。そのうち8兆9,617億円は4特別区と共同の広域連合へ、3兆6,471億円は大阪府へ。財産の約7割が特別区側に残る仕分けだ。",
+          "市債2兆7,569億円のほぼ全額2兆7,550億円を、まず大阪府が引き継ぐ。返済費用は特別区65％・府35％で分け合う計算だ。住民投票は2027年4月11日（予定）で、2026年12月24日からあと108日。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "お金の仕分け表　一般会計・事業会計・メトロ株式",
+        "body": [
+          "一般会計などの財産は計12兆6,088億円で、約7割の8兆9,617億円が4特別区と共同の広域連合へ、3兆6,471億円が大阪府へ移る。金額は台帳価格などによる協定書案・別表の総括表だ。",
+          "水道・下水道・中央卸売市場・港湾の事業会計の財産2兆1,155億円は府がまとめて引き継ぎ、大阪メトロの株式は4特別区で等分する。天王寺動物園と大阪市立美術館は地方独立行政法人の施設で承継対象外、長居スタジアムは市の施設として承継される。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "借金だけ残る？　市債2.7兆円の返済の仕組み",
+        "body": [
+          "市債は計2兆7,569億円。そのほぼ全額にあたる2兆7,550億円を、債権者の保護と金融市場の秩序のため、まず大阪府が一括して引き継ぐ設計だ。借金だけが特別区に残る形ではない。",
+          "返済費用は2024年度残高で算定した場合の計算で特別区65％・大阪府35％の分担。4特別区は府へ償還負担金を支払い、互いに連帯して債務を負う。財産の金額は台帳価格などによるもので時価とは差があり、将来の金利などは未確定だ。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと108日　財産と借金の行き先を数える",
+        "body": [
+          "一般会計などの財産12兆6,088億円のうち特別区側は8兆9,617億円、府は3兆6,471億円。事業会計の財産2兆1,155億円は府へ、大阪メトロの株式は4区で等分。市債2兆7,569億円のほぼ全額は府が引き継ぎ、返済は特別区65％・府35％の分担だ。",
+          "2026年11月26日に協定書案が決定し、2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票が行われる。賛成の場合は2031年1月1日に特別区が設置される。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます　税金・サービス・備え",
+        "body": [
+          "特別区財政調整交付金は法律上、特別区にしか配れない設計で、府へ移った税の75.1％（2023〜2025年度平均の試算）が特別区に戻る。堺市や東大阪市など他の市町村へ吸い上げられる仕組みではない。",
+          "子ども医療費助成や敬老パスは身近なサービスとして特別区が担い、自動では廃止にならない。副首都の要件は首都直下地震の想定区域の外に置くことで、大阪自身の南海トラフ対策は別枠で進める必要がある。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 12,
     "slug": "yukan12",
     "label": "夕刊 第12号",
