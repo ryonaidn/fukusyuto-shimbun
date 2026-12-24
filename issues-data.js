@@ -11,6 +11,146 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "articles": [
+      {
+        "body": [
+          "災害対策本部は4か所だけではない。2020年の法定協議会や市の資料で24区役所単位の方針が確認されてきて、2026年案でも24地域自治区の窓口は今の場所のまま残る。",
+          "保健所は今の大阪市1か所から、4つの特別区それぞれに置く設計だ。住民投票は2027年4月11日（予定）で、2026年12月25日からあと107日。"
+        ],
+        "headline": "もしもの時、どこが動く？　保健所は4区ごとへ",
+        "kicker": "一面",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "body": [
+          "災害対策本部は24区役所単位の方針で、最終配置は各特別区の地域防災計画で確定する。日常の窓口24か所は今の場所に残る。",
+          "「大阪警視庁」と「大阪消防庁」はどちらも仮称で、国へ提起している段階だ。副首都の役目は、東京が止まっても国が止まらないバックアップと、もう一つの成長エンジンの二つである。"
+        ],
+        "headline": "もしもの備え　災害対策本部・保健所・副首都",
+        "kicker": "特集",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "body": [
+          "南海トラフ地震のリスクは事実だが、副首都の要件は首都直下地震の想定区域の外に置くことで、東京と同時に止まらないための備えである。",
+          "副首都の候補は大阪だけではなく、北海道・愛知・福岡も挙がっている。連携協約8分野には防災も入り、府・市双方の議会議決が最低3回必要だ。"
+        ],
+        "headline": "大阪も止まる？　南海トラフと首都直下は別の災害",
+        "kicker": "検証",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "body": [
+          "特別区は4区、地域自治区の窓口は24か所、保健所は市1か所から4特別区ごとへ。財政調整交付金は75.1％（2023〜2025年度平均の試算）で身近な備えの財源を支える。",
+          "2026年11月26日に協定書案が決定し、2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票が行われる。賛成の場合は2031年1月1日に特別区が設置される。"
+        ],
+        "headline": "あと107日　もしもの備えを数える",
+        "kicker": "数字と段取り",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "body": [
+          "災害対策本部が4か所だけになる根拠はない。2020年の資料では24区役所単位の方針が確認されてきて、最終配置は各特別区の地域防災計画で確定する。",
+          "保健所は遠くなるのではなく、市1か所から4特別区ごとへ近くなる。副首都の候補は大阪だけではなく、北海道・愛知・福岡も挙がっている。"
+        ],
+        "headline": "気になる問いに答えます　対策本部・保健所・候補",
+        "kicker": "読みもの",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      }
+    ],
+    "date": "2026年12月25日（金）",
+    "dateISO": "2026-12-25",
+    "edition": "朝刊・全5ページ",
+    "headline": "もしもの時、どこが動く？",
+    "no": 16,
+    "pages": [
+      {
+        "headline": "もしもの時、どこが動く？",
+        "img": "issues/no16-1.jpg",
+        "kicker": "一面",
+        "label": "1面"
+      },
+      {
+        "headline": "もしもの備え　動く場所を並べる",
+        "img": "issues/no16-2.jpg",
+        "kicker": "特集",
+        "label": "2面"
+      },
+      {
+        "headline": "大阪も止まる？　南海トラフの疑問",
+        "img": "issues/no16-3.jpg",
+        "kicker": "検証",
+        "label": "3面"
+      },
+      {
+        "headline": "あと107日　備えを数える",
+        "img": "issues/no16-4.jpg",
+        "kicker": "数字と段取り",
+        "label": "4面"
+      },
+      {
+        "headline": "気になる問いに答えます",
+        "img": "issues/no16-5.jpg",
+        "kicker": "読みもの",
+        "label": "5面"
+      }
+    ],
+    "pdf": "issues/no16.pdf",
+    "sub": "対策本部は24区単位の方針、保健所は4特別区ごとへ、あと107日",
+    "video": {
+      "no": 175,
+      "title": "副首都新聞 第16号 新聞解説 ― もしもの時、どこが動く？",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-16.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-16-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-175"
+    }
+  },
+  {
     "no": 12,
     "slug": "yukan13",
     "label": "夕刊 第13号",
