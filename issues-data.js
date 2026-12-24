@@ -11,6 +11,118 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 12,
+    "slug": "yukan13",
+    "label": "夕刊 第13号",
+    "date": "2026年12月24日（木）",
+    "dateISO": "2026-12-24",
+    "edition": "夕刊・全5ページ",
+    "headline": "決めるのは、身近な議会",
+    "sub": "区議会は合計70人、地域自治区は24区、あと108日",
+    "pdf": "issues/yukan13.pdf",
+    "video": null,
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "決めるのは、身近な議会",
+        "img": "issues/yukan13-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "区議会と、地域自治区　今日の一枚絵2枚で伝えた",
+        "img": "issues/yukan13-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "決める人の心配に答える　区議会も地域も、身近に",
+        "img": "issues/yukan13-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと108日　進み方を数える",
+        "img": "issues/yukan13-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ",
+        "img": "issues/yukan13-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "決めるのは、身近な議会　区議会は合計70人",
+        "body": [
+          "応援サイトは24日、一枚絵2枚を追加した。「区議会は合計70人」と「地域自治区は24区」だ。決める議会も地域の単位も、身近な形でそろう。",
+          "窓口は24か所そのままで、相談は今の場所で続く。住民投票は2027年4月11日（予定）で、あと108日。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "区議会と、地域自治区　決める人を身近に置く",
+        "body": [
+          "区議会は4つの特別区それぞれに置かれ区議は合計70人、区長と区議会は住民が選挙で選ぶ。今の24区は地域自治区として残り、窓口は24か所そのままで相談は今の場所で続く。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "決める人の心配に答える　遠くならない形",
+        "body": [
+          "区議会は合計70人、地域自治区は24区。連携協約は法制度だが、片方が予算を通さなければ中身が空洞化するリスクもある。財政調整75.1％は2023〜2025年度平均の試算である。"
+        ],
+        "links": [
+          {
+            "label": "判定所",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/claim.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと108日　段取りとサイトの数字",
+        "body": [
+          "住民投票は2027年4月11日（予定）で、あと108日。2027年2月に府・市両議会で審議し、賛成なら2028年に副首都として始動、2031年1月1日に特別区を設置する。応援サイトはぐるりん先生動画94本、ポッドキャスト78回まで積み上がっている。大阪の天気は今夜遅くに雨で最低6℃・降水確率100％、明日25日は雨で最高10℃・最低5℃・降水確率100％（weather.com、24日夕方確認）。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ　休憩室と明日の朝刊予告",
+        "body": [
+          "夕刊はカラー多め・写真多めで心を動かす未来を語り、朝刊は数字と段取りを読む。号数は朝刊と通しにせず「夕刊 第N号」で数える。休憩室ではぐるりん先生動画が全94本公開中。明日の朝刊は6時、夕刊は17時発行。"
+        ],
+        "links": [
+          {
+            "label": "休憩室",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/breakroom.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 15,
     "date": "2026年12月24日（木）",
     "dateISO": "2026-12-24",
