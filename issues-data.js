@@ -11,6 +11,118 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 14,
+    "slug": "yukan14",
+    "label": "夕刊 第14号",
+    "date": "2026年12月25日（金）",
+    "dateISO": "2026-12-25",
+    "edition": "夕刊・全5ページ",
+    "headline": "人は仕事と一緒に移る",
+    "sub": "中央卸売市場は府で一つの台所に、窓口は24か所そのまま、あと107日",
+    "pdf": "issues/yukan14.pdf",
+    "video": null,
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "人は仕事と一緒に移る",
+        "img": "issues/yukan14-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "台所と、働く人　今日の一枚絵2枚で伝えた",
+        "img": "issues/yukan14-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "暮らしの心配に答える　台所も人も、行き先あり",
+        "img": "issues/yukan14-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと107日　進み方を数える",
+        "img": "issues/yukan14-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ",
+        "img": "issues/yukan14-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "人は仕事と一緒に移る　台所は府で一つに",
+        "body": [
+          "応援サイトは25日、一枚絵2枚を追加した。「中央卸売市場は、府で一つの台所に」と「職員は、仕事と一緒に移る」だ。広い仕事は府へ、身近な仕事は特別区へ。",
+          "窓口は24か所そのままで、相談は今の場所で続く。住民投票は2027年4月11日（予定）で、あと107日。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "台所と、働く人　行き先は決まっている",
+        "body": [
+          "中央卸売市場の財産は大阪府が一括して引き継ぎ、職員は仕事の分担に沿って大阪府か特別区へ移る。窓口は24か所そのままで相談は今の場所で続く。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "暮らしの心配に答える　止まらない形",
+        "body": [
+          "市場は府で一つに、職員は仕事と一緒に移る。連携協約は法制度だが、片方が予算を通さなければ中身が空洞化するリスクもある。財政調整75.1％は2023〜2025年度平均の試算である。"
+        ],
+        "links": [
+          {
+            "label": "判定所",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/claim.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと107日　段取りとサイトの数字",
+        "body": [
+          "住民投票は2027年4月11日（予定）で、あと107日。2027年2月に府・市両議会で審議し、賛成なら2028年に副首都として始動、2031年1月1日に特別区を設置する。応援サイトはぐるりん先生動画99本、ポッドキャスト78回まで積み上がっている。大阪の天気は今夜曇りで最低4℃・降水確率20％、明日26日は午後に雨で最高5℃・最低1℃・降水確率60％（weather.com、25日夕方確認）。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ　休憩室と明日の朝刊予告",
+        "body": [
+          "夕刊はカラー多め・写真多めで心を動かす未来を語り、朝刊は数字と段取りを読む。号数は朝刊と通しにせず「夕刊 第N号」で数える。休憩室ではぐるりん先生動画が全99本公開中。明日の朝刊は6時、夕刊は17時発行。"
+        ],
+        "links": [
+          {
+            "label": "休憩室",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/breakroom.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "articles": [
       {
         "body": [
