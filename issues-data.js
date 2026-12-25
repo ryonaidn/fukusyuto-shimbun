@@ -11,6 +11,146 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 17,
+    "date": "2026年12月26日（土）",
+    "dateISO": "2026-12-26",
+    "edition": "朝刊・全5ページ",
+    "headline": "暮らしの支援は、消えない",
+    "sub": "子育て・福祉・敬老パスは身近な特別区へ、窓口は24か所そのまま、あと106日",
+    "pdf": "issues/no17.pdf",
+    "video": {
+      "no": 178,
+      "title": "副首都新聞 第17号 新聞解説 ― 暮らしの支援は、消えない",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-17.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-17-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-178"
+    },
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "暮らしの支援は、消えない",
+        "img": "issues/no17-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "支援の置き場所",
+        "img": "issues/no17-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "区で差が出る？",
+        "img": "issues/no17-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと106日　支援を数える",
+        "img": "issues/no17-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます",
+        "img": "issues/no17-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "暮らしの支援は、消えない　身近な仕事は特別区へ",
+        "body": [
+          "子育て・福祉など暮らしの支援は、消えると決まったものではない。身近な仕事は4つの特別区が担い、窓口は今の24か所に残る。",
+          "支援の中身は、選挙で選ぶ区長と区議会が予算で決める。住民投票は2027年4月11日（予定）で、2026年12月26日からあと106日。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "支援の置き場所　子育て・福祉・敬老パス",
+        "body": [
+          "保育・子育て・高齢者支援・敬老パスは身近な特別区が担い、広域の仕事は府へ一本化する。日常の窓口24か所は今の場所に残る。",
+          "財政調整交付金は特別区側へ75.1％（2023〜2025年度平均の試算）で、区の財源を平準化して身近な支援を支える。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "区で差が出る？　平準化と工夫を分けて読む",
+        "body": [
+          "区ごとに工夫できる分、支援の中身に違いが出る余地はある。ただし財源は財政調整で平準化され、消えると決まった支援はない。",
+          "保険料の額など制度の細部は準備期間に具体化する。決まっていないことは未確定として書く。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと106日　支援を数える",
+        "body": [
+          "特別区は4区、地域自治区の窓口は24か所、区議は4区合計70人。財政調整交付金は75.1％（2023〜2025年度平均の試算）である。",
+          "2026年11月26日に協定書案が決定し、2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票が行われる。賛成の場合は2031年1月1日に特別区が設置される。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます　支援・敬老パス・窓口",
+        "body": [
+          "暮らしの支援は消えると決まったものではない。敬老パスのような住民サービスも特別区が担う身近な仕事で、消えると決まった事実はない。",
+          "窓口は遠くならない。今の24区役所は地域自治区の窓口として残り、相談や手続きは今の場所で続く。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 14,
     "slug": "yukan14",
     "label": "夕刊 第14号",
