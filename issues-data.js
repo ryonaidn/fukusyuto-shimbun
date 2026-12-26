@@ -11,6 +11,118 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 15,
+    "slug": "yukan15",
+    "label": "夕刊 第15号",
+    "date": "2026年12月26日（土）",
+    "dateISO": "2026-12-26",
+    "edition": "夕刊・全5ページ",
+    "headline": "海の玄関は、一つになる",
+    "sub": "港湾は府で一つの玄関に、道は広さで分担、あと106日",
+    "pdf": "issues/yukan15.pdf",
+    "video": null,
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "海の玄関は、一つになる",
+        "img": "issues/yukan15-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "港と、道の行き先　今日の一枚絵2枚で伝えた",
+        "img": "issues/yukan15-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "暮らしの心配に答える　港も道も、行き先あり",
+        "img": "issues/yukan15-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと106日　進み方を数える",
+        "img": "issues/yukan15-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ",
+        "img": "issues/yukan15-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "海の玄関は、一つになる　港は府で一つに",
+        "body": [
+          "応援サイトは26日、一枚絵2枚を追加した。「港湾は、府で一つの玄関に」と「道路は、広い道は府・身近な道は特別区」だ。広い仕事は府へ、身近な仕事は特別区へ。",
+          "窓口は24か所そのままで、相談は今の場所で続く。住民投票は2027年4月11日（予定）で、あと106日。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "港と、道の行き先　行き先は決まっている",
+        "body": [
+          "港湾の事業財産は大阪府がまとめて引き継ぎ、道路は国道・府道が府、市道が特別区と広さで分担する。窓口は24か所そのままで相談は今の場所で続く。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "暮らしの心配に答える　止まらない形",
+        "body": [
+          "港は府で一つに、道は広さで分担する。連携協約は法制度だが、片方が予算を通さなければ中身が空洞化するリスクもある。財政調整75.1％は2023〜2025年度平均の試算である。"
+        ],
+        "links": [
+          {
+            "label": "判定所",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/claim.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと106日　段取りとサイトの数字",
+        "body": [
+          "住民投票は2027年4月11日（予定）で、あと106日。2027年2月に府・市両議会で審議し、賛成なら2028年に副首都として始動、2031年1月1日に特別区を設置する。応援サイトはぐるりん先生動画104本、ポッドキャスト78回まで積み上がっている。大阪の天気は今夜雨のち雪まじりで最低1℃・降水確率70％、明日27日は晴れ時々曇りで最高6℃・最低0℃・降水確率0％（weather.com、26日夕方確認）。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ　休憩室と明日の朝刊予告",
+        "body": [
+          "夕刊はカラー多め・写真多めで心を動かす未来を語り、朝刊は数字と段取りを読む。号数は朝刊と通しにせず「夕刊 第N号」で数える。休憩室ではぐるりん先生動画が全104本公開中。明日の朝刊は6時、夕刊は17時発行。"
+        ],
+        "links": [
+          {
+            "label": "休憩室",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/breakroom.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 17,
     "date": "2026年12月26日（土）",
     "dateISO": "2026-12-26",
