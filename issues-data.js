@@ -11,6 +11,146 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "articles": [
+      {
+        "body": [
+          "今の府市連携には成果がある。ただ首長同士の関係に頼る形で、連携協約も府・市双方の議会の議決で覆しうる。",
+          "特別区は広域は府・身近は4特別区と、自治体の形として固定する設計だ。住民投票は2027年4月11日（予定）で、2026年12月27日からあと105日。"
+        ],
+        "headline": "「今のままの連携」と、何が違う？　首長同士の約束か、自治体の仕組みか",
+        "kicker": "一面",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "body": [
+          "いわゆるバーチャル大阪都は法律上の制度名ではなく、今の体制を指す呼び名である。連携協約は首長合意だけでは結べず、双方議会の議決が必須で最低でも3回必要だ。",
+          "府市が競った時代の損失として、フェスティバルゲート340億円、なにわの海の時空間253億円、阿倍野再開発4,800億円、ATC3,065億円も並べる。"
+        ],
+        "headline": "3つの体制を比べる　今の連携・連携協約・特別区",
+        "kicker": "特集",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "body": [
+          "連携協約の始動は2028年4月ごろで、特別区の2031年1月1日より早いのは事実である。ただし副首都の指定に先着順も数上限もない。",
+          "東京は区55.1％・都44.9％の条例固定、大阪案は区75.1％・府24.9％の積上げ試算である。将来トップが変わった時に仕組みとして残るかまで見る。"
+        ],
+        "headline": "早い・安い・うまい？　早さと強さを分けて読む",
+        "kicker": "検証",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "判定所 61件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/hantei.html"
+          }
+        ]
+      },
+      {
+        "body": [
+          "特別区は4区、地域自治区の窓口は24か所、区議は4区合計70人。財政調整交付金は75.1％（2023〜2025年度平均の試算）である。過去2回の票差は10,741票と17,167票だった。",
+          "2026年11月26日に協定書案が決定し、2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票が行われる。賛成の場合は2031年1月1日に特別区が設置される。"
+        ],
+        "headline": "あと105日　比べ方を数える",
+        "kicker": "数字と段取り",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "body": [
+          "今回の対象は大阪市だけで、堺市など隣接市町村の参加には別途の法定協・議会承認・住民投票が必要である。児童相談所は身近な事務として特別区が担う設計だ。",
+          "協定書案にごみ収集の民営化の定めはなく、特別区の身近な仕事として続く。回収日や分別の細部は準備期間に確定する。"
+        ],
+        "headline": "気になる問いに答えます　堺市・児童相談所・ごみ収集",
+        "kicker": "読みもの",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      }
+    ],
+    "date": "2026年12月27日（日）",
+    "dateISO": "2026-12-27",
+    "edition": "朝刊・全5ページ",
+    "headline": "「今のままの連携」と、何が違う？",
+    "no": 18,
+    "pages": [
+      {
+        "headline": "「今のままの連携」と、何が違う？",
+        "img": "issues/no18-1.jpg",
+        "kicker": "一面",
+        "label": "1面"
+      },
+      {
+        "headline": "3つの体制を比べる",
+        "img": "issues/no18-2.jpg",
+        "kicker": "特集",
+        "label": "2面"
+      },
+      {
+        "headline": "早い・安い・うまい？",
+        "img": "issues/no18-3.jpg",
+        "kicker": "検証",
+        "label": "3面"
+      },
+      {
+        "headline": "あと105日　比べ方を数える",
+        "img": "issues/no18-4.jpg",
+        "kicker": "数字と段取り",
+        "label": "4面"
+      },
+      {
+        "headline": "気になる問いに答えます",
+        "img": "issues/no18-5.jpg",
+        "kicker": "読みもの",
+        "label": "5面"
+      }
+    ],
+    "pdf": "issues/no18.pdf",
+    "sub": "首長同士の約束か、自治体の仕組みか、連携協約は議決が最低3回、あと105日",
+    "video": {
+      "no": 181,
+      "title": "副首都新聞 第18号 新聞解説 ― 「今のままの連携」と、何が違う？",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-18.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-18-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-181"
+    }
+  },
+  {
     "no": 15,
     "slug": "yukan15",
     "label": "夕刊 第15号",
