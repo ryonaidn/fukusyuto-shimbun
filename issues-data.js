@@ -11,6 +11,118 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 16,
+    "slug": "yukan16",
+    "label": "夕刊 第16号",
+    "date": "2026年12月27日（日）",
+    "dateISO": "2026-12-27",
+    "edition": "夕刊・全5ページ",
+    "headline": "緑も大切な場所も、近くで支える",
+    "sub": "公園は大きさで分担、斎場・霊園は特別区、あと105日",
+    "pdf": "issues/yukan16.pdf",
+    "video": null,
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "緑も大切な場所も、近くで支える",
+        "img": "issues/yukan16-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "公園と、斎場の行き先　今日の一枚絵2枚で伝えた",
+        "img": "issues/yukan16-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "暮らしの心配に答える　公園も斎場も、行き先あり",
+        "img": "issues/yukan16-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと105日　進み方を数える",
+        "img": "issues/yukan16-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ",
+        "img": "issues/yukan16-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "緑も大切な場所も、近くで支える　公園は分担、斎場は特別区",
+        "body": [
+          "応援サイトは27日、一枚絵2枚を追加した。「公園は、大きさで分担する」と「斎場・霊園は、特別区が引き継ぐ」だ。広い仕事は府へ、身近な仕事は特別区へ。",
+          "窓口は24か所そのままで、相談は今の場所で続く。住民投票は2027年4月11日（予定）で、あと105日。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "公園と、斎場の行き先　行き先は決まっている",
+        "body": [
+          "鶴見緑地・大阪城など大きな公園は大阪府が所管し、身近な地域公園は特別区が維持管理する。斎場・霊園の管理運営は特別区が担い、窓口は24か所そのままで相談は今の場所で続く。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "暮らしの心配に答える　止まらない形",
+        "body": [
+          "公園は大きさで分担し、斎場・霊園は特別区が引き継ぐ。連携協約は法制度だが、片方が予算を通さなければ中身が空洞化するリスクもある。財政調整75.1％は2023〜2025年度平均の試算である。"
+        ],
+        "links": [
+          {
+            "label": "判定所",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/claim.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと105日　段取りとサイトの数字",
+        "body": [
+          "住民投票は2027年4月11日（予定）で、あと105日。2027年2月に府・市両議会で審議し、賛成なら2028年に副首都として始動、2031年1月1日に特別区を設置する。応援サイトはぐるりん先生動画109本、ポッドキャスト78回まで積み上がっている。大阪の天気は今夜概ね晴れで最低0℃・降水確率10％、明日28日は曇りのち晴れで最高10℃・最低4℃・降水確率20％（weather.com、27日夕方確認）。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ　休憩室と明日の朝刊予告",
+        "body": [
+          "夕刊はカラー多め・写真多めで心を動かす未来を語り、朝刊は数字と段取りを読む。号数は朝刊と通しにせず「夕刊 第N号」で数える。休憩室ではぐるりん先生動画が全109本公開中。明日の朝刊は6時、夕刊は17時発行。"
+        ],
+        "links": [
+          {
+            "label": "休憩室",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/breakroom.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "articles": [
       {
         "body": [
