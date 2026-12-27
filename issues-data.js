@@ -11,6 +11,146 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "articles": [
+      {
+        "body": [
+          "住民投票は特別区を設置するかどうかという制度の是非を問う。賛成多数なら設置へ進み、反対多数なら設置されない。",
+          "選挙は区長と区議という人を選ぶ。住民投票は2027年4月11日（予定）で、2026年12月28日からあと104日。"
+        ],
+        "headline": "選挙と住民投票、どう違う？　人を選ぶ一票と制度を決める一票",
+        "kicker": "一面",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "body": [
+          "特別区になると、区長は市長任命の職員から住民の直接選挙で選ぶ公選に変わる。",
+          "区議定数は淀川13・北17・中央18・天王寺22で合計70人。今の大阪市議会81人と比べても増える設計ではない。"
+        ],
+        "headline": "人を選ぶ選挙・制度を決める投票　区長は公選に変わる",
+        "kicker": "特集",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "body": [
+          "法律は選挙と住民投票の同日実施を認めている。一方で総務省は2026年10月、期日を重ねないよう求める技術的助言の通知を出した。",
+          "選挙期間中、候補者を擁立していない政党や政治団体の街頭演説・ポスター・ビラ配布などは制限される。個人の政治活動や電話・インターネットは規制対象外で、同日実施の日程は正式決定していない。"
+        ],
+        "headline": "同日実施の論点　メリットと制限を分けて読む",
+        "kicker": "検証",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "判定所 61件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/hantei.html"
+          }
+        ]
+      },
+      {
+        "body": [
+          "区議は4区合計70人、今の大阪市議会は81人。職員配置の目安は4区計約12,800人で、業務増760人・効率化減140人の差引620人増という公式試算である。",
+          "2026年11月26日に協定書案が決定し、2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票が行われる。賛成の場合は2031年1月1日に特別区が設置される。"
+        ],
+        "headline": "あと104日　選ぶと決めるを数える",
+        "kicker": "数字と段取り",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "body": [
+          "町名は原則として特別区名と今の行政区名と今の町名を並べる形で、正式決定前に住民の意見を聞く手続きが協定書案に盛り込まれている。",
+          "同日投票は投票率向上が期待される一方で分かりにくいとの声もあり、日程は正式決定していない。職員は業務に沿って特別区や府へ移り、給与は条例と人事委員会勧告に基づく。"
+        ],
+        "headline": "気になる問いに答えます　町名・同日投票・職員と給与",
+        "kicker": "読みもの",
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      }
+    ],
+    "date": "2026年12月28日（月）",
+    "dateISO": "2026-12-28",
+    "edition": "朝刊・全5ページ",
+    "headline": "選挙と住民投票、どう違う？",
+    "no": 19,
+    "pages": [
+      {
+        "headline": "選挙と住民投票、どう違う？",
+        "img": "issues/no19-1.jpg",
+        "kicker": "一面",
+        "label": "1面"
+      },
+      {
+        "headline": "人を選ぶ選挙・制度を決める投票",
+        "img": "issues/no19-2.jpg",
+        "kicker": "特集",
+        "label": "2面"
+      },
+      {
+        "headline": "同日実施の論点",
+        "img": "issues/no19-3.jpg",
+        "kicker": "検証",
+        "label": "3面"
+      },
+      {
+        "headline": "あと104日　選ぶと決めるを数える",
+        "img": "issues/no19-4.jpg",
+        "kicker": "数字と段取り",
+        "label": "4面"
+      },
+      {
+        "headline": "気になる問いに答えます",
+        "img": "issues/no19-5.jpg",
+        "kicker": "読みもの",
+        "label": "5面"
+      }
+    ],
+    "pdf": "issues/no19.pdf",
+    "sub": "人を選ぶ一票と制度を決める一票、区長は公選に変わる、あと104日",
+    "video": {
+      "no": 184,
+      "title": "副首都新聞 第19号 新聞解説 ― 選挙と住民投票、どう違う？",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-19.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-19-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-184"
+    }
+  },
+  {
     "no": 16,
     "slug": "yukan16",
     "label": "夕刊 第16号",
