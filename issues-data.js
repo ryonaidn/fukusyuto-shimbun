@@ -11,6 +11,146 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 20,
+    "date": "2026年12月29日（火）",
+    "dateISO": "2026-12-29",
+    "edition": "朝刊・全5ページ",
+    "headline": "副首都法って、誰のための法律？",
+    "sub": "国全体の継続と大阪の備え、申請は2027年6月から、あと103日",
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "副首都法って、誰のための法律？",
+        "img": "issues/no20-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "決まったこと・まだのこと",
+        "img": "issues/no20-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "大阪だけの法律？",
+        "img": "issues/no20-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと103日　法律の段取りを数える",
+        "img": "issues/no20-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます",
+        "img": "issues/no20-5.jpg"
+      }
+    ],
+    "pdf": "issues/no20.pdf",
+    "video": {
+      "no": 187,
+      "title": "副首都新聞 第20号 新聞解説 ― 副首都法って、誰のための法律？",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-20.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-20-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-187"
+    },
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "副首都法って、誰のための法律？　国全体の継続と、大阪の備え",
+        "body": [
+          "副首都法は国家社会機能の継続と副首都の整備を進める法律で、2026年10月30日に施行された。大阪だけを対象にした法律ではなく、指定の枠組みを定める。",
+          "住民投票は2027年4月11日（予定）で、2026年12月29日からあと103日。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "決まったこと・まだのこと　申請は2027年6月から",
+        "body": [
+          "副首都法は令和8年法律第78号で、2026年7月24日に成立し、7月31日に公布、10月30日に施行された。",
+          "副首都の指定申請は2027年6月以降に行え、指定の効力発生は2028年4月頃が想定されている。指定先はまだ決まっていない。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "大阪だけの法律？　枠組みと対象を分けて読む",
+        "body": [
+          "副首都法は大阪だけを対象にした法律ではなく、一般の枠組み法である。候補には北海道・愛知・福岡も挙がる。",
+          "特別区の設置は必須ではなく、必要な地方行政体制として特別区の設置または連携協約の締結等が挙げられている。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "判定所 61件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/hantei.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと103日　法律の段取りを数える",
+        "body": [
+          "副首都法の成立時、参議院では賛成123・反対121だった。政府の基本的考え方は2026年11月27日に正式決定された。",
+          "2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票、2027年6月以降に指定申請、賛成の場合は2031年1月1日に特別区が設置される。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます　指定・特別区・お金",
+        "body": [
+          "大阪はまだ副首都に決まっていない。指定申請は2027年6月以降で、効力発生は2028年4月頃が想定されている。",
+          "特別区の設置は必須ではなく連携協約の道も挙げられている。整備費用の全体像は現時点では示されておらず、金額は今後の計画と国会の予算審議で決まる。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 17,
     "slug": "yukan17",
     "label": "夕刊 第17号",
