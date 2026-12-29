@@ -11,6 +11,146 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 21,
+    "date": "2026年12月30日（水）",
+    "dateISO": "2026-12-30",
+    "edition": "朝刊・全5ページ",
+    "headline": "堺市や他市町村、影響はある？",
+    "sub": "特別区は大阪市だけ、副首都指定は大阪府全体、あと102日",
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "堺市や他市町村、影響はある？",
+        "img": "issues/no21-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "誰が決め、どこが変わる",
+        "img": "issues/no21-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "税金は他市へ？",
+        "img": "issues/no21-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと102日　境界線を数える",
+        "img": "issues/no21-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます",
+        "img": "issues/no21-5.jpg"
+      }
+    ],
+    "pdf": "issues/no21.pdf",
+    "video": {
+      "no": 190,
+      "title": "副首都新聞 第21号 新聞解説 ― 堺市や他市町村、影響はある？",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-21.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-21-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-190"
+    },
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "堺市や他市町村、影響はある？　特別区は大阪市だけ、指定は府全体",
+        "body": [
+          "住民投票の対象は大阪市民だけで、堺市など他市町村が特別区になる話ではない。他市の住民サービスや税金は直接変わらない。",
+          "住民投票は2027年4月11日（予定）で、2026年12月30日からあと102日。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "誰が決め、どこが変わる　大阪市と大阪府全体の境界",
+        "body": [
+          "住民投票で決めるのは大阪市の特別区再編で、窓口24か所は今の場所に残る。副首都指定の枠組みは大阪府全体が対象である。",
+          "連携協約は地方自治法第252条の2に基づく法制度で、副首都用には8分野の具体化など上乗せ要件があり、府・市双方の議会の議決が最低でも3回通る。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "税金は他市へ？　交付金の宛先を分けて読む",
+        "body": [
+          "固定資産税や法人市民税など府に移った税は、特別区財政調整交付金として法律上、特別区にしか配れない。堺市や東大阪市の予算に回る仕組みではない。",
+          "2026年協定書案の試算（2023〜2025年度平均）では、府に移った税の75.1％が交付金として特別区に戻る設計である。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "判定所 61件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/hantei.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと102日　境界線を数える",
+        "body": [
+          "特別区は4区、日常の窓口は24か所そのまま。初期費用は約624億円、毎年の経費は約80億円で、いずれも試算である。",
+          "2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票、2027年6月以降に指定申請、賛成の場合は2031年1月1日に特別区が設置される。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます　堺市・お金・他地域",
+        "body": [
+          "堺市や東大阪市に住む人は住民投票の対象ではなく、税金や窓口も直接は変わらない。",
+          "副首都の枠組みは法律上、大阪一つに限らない多極分散の形で、要件を満たす複数地域が候補になる。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 18,
     "slug": "yukan18",
     "label": "夕刊 第18号",
