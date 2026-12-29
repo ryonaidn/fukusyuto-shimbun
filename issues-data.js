@@ -11,6 +11,118 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 18,
+    "slug": "yukan18",
+    "label": "夕刊 第18号",
+    "date": "2026年12月29日（火）",
+    "dateISO": "2026-12-29",
+    "edition": "夕刊・全5ページ",
+    "headline": "子育ては近く、学びは大きく",
+    "sub": "保育所は特別区が引き継ぎ、大学は府と市が作った形、あと103日",
+    "pdf": "issues/yukan18.pdf",
+    "video": null,
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "子育ては近く、学びは大きく",
+        "img": "issues/yukan18-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "保育と、大学の行き先　今日の一枚絵2枚で伝えた",
+        "img": "issues/yukan18-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "暮らしの心配に答える　子育ても、行き先あり",
+        "img": "issues/yukan18-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと103日　進み方を数える",
+        "img": "issues/yukan18-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ",
+        "img": "issues/yukan18-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "子育ては近く、学びは大きく　保育は近く、学びは大きく",
+        "body": [
+          "応援サイトは29日、一枚絵2枚を追加した。「保育所は、特別区が引き継ぐ」と「大阪公立大学は、府と市が作った大学」だ。身近な仕事は特別区へ、広い仕事は府へ。",
+          "窓口は24か所そのままで、相談は今の場所で続く。住民投票は2027年4月11日（予定）で、あと103日。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "保育と、大学の行き先　行き先は決まっている",
+        "body": [
+          "保育所の仕事は子育て支援と並んで特別区が担い、地域の実情に合わせて進める。公立大学法人大阪は2019年4月に大阪府と大阪市が共同で設立し、2022年4月に大阪公立大学が開学した。窓口は24か所そのままで相談は今の場所で続く。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "暮らしの心配に答える　止まらない形",
+        "body": [
+          "保育所は特別区が引き継ぎ、大学は府と市が作った形で育つ。連携協約は法制度だが、片方が予算を通さなければ中身が空洞化するリスクもある。財政調整75.1％は2023〜2025年度平均の試算である。"
+        ],
+        "links": [
+          {
+            "label": "判定所",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/claim.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと103日　段取りとサイトの数字",
+        "body": [
+          "住民投票は2027年4月11日（予定）で、あと103日。2027年2月に府・市両議会で審議し、賛成なら2028年に副首都として始動、2031年1月1日に特別区を設置する。応援サイトはぐるりん先生動画119本、ポッドキャスト78回まで積み上がっている。大阪の天気は今夜晴れ間があり最低2℃・降水確率10％、明日30日は雲が多めで最高11℃・最低4℃・降水確率10％（weather.com、29日確認）。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ　休憩室と明日の朝刊予告",
+        "body": [
+          "夕刊はカラー多め・写真多めで心を動かす未来を語り、朝刊は数字と段取りを読む。号数は朝刊と通しにせず「夕刊 第N号」で数える。休憩室ではぐるりん先生動画が全119本公開中。明日の朝刊は6時、夕刊は17時発行。"
+        ],
+        "links": [
+          {
+            "label": "休憩室",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/breakroom.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 20,
     "date": "2026年12月29日（火）",
     "dateISO": "2026-12-29",
