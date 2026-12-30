@@ -11,6 +11,118 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 19,
+    "slug": "yukan19",
+    "label": "夕刊 第19号",
+    "date": "2026年12月30日（水）",
+    "dateISO": "2026-12-30",
+    "edition": "夕刊・全5ページ",
+    "headline": "高校も地下鉄も、もう形がある",
+    "sub": "高校は府立に一本化済み、地下鉄は大阪メトロが走り続ける、あと102日",
+    "pdf": "issues/yukan19.pdf",
+    "video": null,
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "高校も地下鉄も、もう形がある",
+        "img": "issues/yukan19-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "高校と地下鉄の行き先　今日の一枚絵2枚で伝えた",
+        "img": "issues/yukan19-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "暮らしの心配に答える　高校も地下鉄も、行き先あり",
+        "img": "issues/yukan19-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと102日　進み方を数える",
+        "img": "issues/yukan19-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ",
+        "img": "issues/yukan19-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "高校も地下鉄も、もう形がある　形は先にできている",
+        "body": [
+          "応援サイトは30日、一枚絵2枚を追加した。「高校は、もう府立に一本化」と「地下鉄は、大阪メトロが走り続ける」だ。広い仕事は府へ、身近な仕事は特別区へ。",
+          "窓口は24か所そのままで、相談は今の場所で続く。住民投票は2027年4月11日（予定）で、あと102日。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "高校と地下鉄の行き先　行き先は決まっている",
+        "body": [
+          "大阪市立高等学校22校と中学校2校は2022年4月に大阪府へ移管され、小中学校は特別区が担う。大阪市営地下鉄は2018年4月に大阪メトロとして民営化され、地下鉄と市バスは運営を続ける。窓口は24か所そのままで相談は今の場所で続く。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "暮らしの心配に答える　止まらない形",
+        "body": [
+          "高校は府立に一本化済みで、地下鉄は大阪メトロが走り続ける。連携協約は法制度だが、片方が予算を通さなければ中身が空洞化するリスクもある。財政調整75.1％は2023〜2025年度平均の試算である。"
+        ],
+        "links": [
+          {
+            "label": "判定所",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/claim.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと102日　段取りとサイトの数字",
+        "body": [
+          "住民投票は2027年4月11日（予定）で、あと102日。2027年2月に府・市両議会で審議し、賛成なら2028年に副首都として始動、2031年1月1日に特別区を設置する。応援サイトはぐるりん先生動画124本、ポッドキャスト78回まで積み上がっている。大阪の天気は今夜弱い雨で最低4℃・降水確率40％、明日31日は午後から雨で最高8℃・最低7℃・降水確率100％（weather.com、30日確認）。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ　休憩室と明日の朝刊予告",
+        "body": [
+          "夕刊はカラー多め・写真多めで心を動かす未来を語り、朝刊は数字と段取りを読む。号数は朝刊と通しにせず「夕刊 第N号」で数える。休憩室ではぐるりん先生動画が全124本公開中。明日の朝刊は6時、夕刊は17時発行。"
+        ],
+        "links": [
+          {
+            "label": "休憩室",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/breakroom.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 21,
     "date": "2026年12月30日（水）",
     "dateISO": "2026-12-30",
