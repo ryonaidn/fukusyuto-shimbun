@@ -11,6 +11,118 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 20,
+    "slug": "yukan20",
+    "label": "夕刊 第20号",
+    "date": "2026年12月31日（木）",
+    "dateISO": "2026-12-31",
+    "edition": "夕刊・全5ページ",
+    "headline": "大みそか、来年は決める年",
+    "sub": "動物園もごみ処理も行き先あり、あと101日",
+    "pdf": "issues/yukan20.pdf",
+    "video": null,
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "大みそか、来年は決める年",
+        "img": "issues/yukan20-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "動物園と、ごみ処理の行き先　今日の一枚絵2枚で伝えた",
+        "img": "issues/yukan20-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "暮らしの心配に答える　動物園もごみ処理も、行き先あり",
+        "img": "issues/yukan20-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと101日　進み方を数える",
+        "img": "issues/yukan20-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ",
+        "img": "issues/yukan20-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "大みそか、来年は決める年　2027年が始まる",
+        "body": [
+          "応援サイトは31日、一枚絵2枚を追加した。天王寺動物園と、ごみ処理組合の話だ。身近な仕事は特別区へ、広い仕事は府へ。",
+          "窓口は24か所そのままで、相談は今の場所で続く。住民投票は2027年4月11日（予定）で、あと101日。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "動物園と、ごみ処理の行き先　行き先は整理されている",
+        "body": [
+          "天王寺動物園のような身近な施設は特別区が引き継ぐ暮らしの仕事として整理され、ごみ処理のような広域の仕事は組合や府の形で支え続ける。窓口は24か所そのままで相談は今の場所で続く。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "暮らしの心配に答える　止まらない形",
+        "body": [
+          "動物園など身近な施設は特別区へ、ごみ処理など広域の仕事は組合と府で支える。連携協約は法制度だが、片方が予算を通さなければ中身が空洞化するリスクもある。財政調整75.1％は2023〜2025年度平均の試算である。"
+        ],
+        "links": [
+          {
+            "label": "判定所",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/claim.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと101日　段取りとサイトの数字",
+        "body": [
+          "住民投票は2027年4月11日（予定）で、あと101日。2027年2月に府・市両議会で審議し、賛成なら2028年に副首都として始動、2031年1月1日に特別区を設置する。応援サイトはぐるりん先生動画129本、ポッドキャスト78回まで積み上がっている。大阪の天気は今夜雨のち止みで最低6℃・降水確率100％、明日1月1日は午前ににわか雨で最高9℃・最低2℃・降水確率50％（weather.com、31日確認）。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ　休憩室と明日の朝刊予告",
+        "body": [
+          "夕刊はカラー多め・写真多めで心を動かす未来を語り、朝刊は数字と段取りを読む。号数は朝刊と通しにせず「夕刊 第N号」で数える。休憩室ではぐるりん先生動画が全129本公開中。明日の朝刊は6時、夕刊は17時発行。"
+        ],
+        "links": [
+          {
+            "label": "休憩室",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/breakroom.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 22,
     "date": "2026年12月31日（木）",
     "dateISO": "2026-12-31",
