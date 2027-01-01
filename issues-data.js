@@ -11,6 +11,146 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 24,
+    "date": "2027年1月2日（土）",
+    "dateISO": "2027-01-02",
+    "edition": "朝刊・全5ページ",
+    "headline": "窓口は今の場所のまま、仕組みは新しく",
+    "sub": "窓口24か所は今の場所、相談は今の場所で続く、住民投票まであと99日",
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "窓口は今の場所のまま、仕組みは新しく",
+        "img": "issues/no24-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "窓口を行き先で",
+        "img": "issues/no24-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "窓口は遠くなる？",
+        "img": "issues/no24-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと99日　99日を数える",
+        "img": "issues/no24-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます",
+        "img": "issues/no24-5.jpg"
+      }
+    ],
+    "pdf": "issues/no24.pdf",
+    "video": {
+      "no": 199,
+      "title": "副首都新聞 第24号 新聞解説 ― 窓口は今の場所のまま、仕組みは新しく",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-24.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-24-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-199"
+    },
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "窓口は今の場所のまま、仕組みは新しく",
+        "body": [
+          "特別区になっても窓口24か所は今の場所のままで、相談は今の場所で続く。住民投票は2027年4月11日（予定）で、2027年1月2日からあと99日。",
+          "過去2回の住民投票の票差は10,741票と17,167票だった。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "窓口を行き先で　身近な仕事は特別区へ",
+        "body": [
+          "身近な仕事は特別区へ、広い仕事は府へ。窓口24か所は今の場所のまま、職員配置の目安は約12,800人である。",
+          "2027年2月に府・市両議会で審議し、住民投票は2027年4月11日（予定）である。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "窓口は遠くなる？　行き先を分ける",
+        "body": [
+          "窓口24か所は今の場所のままで、相談は今の場所で続く。個別料金の将来額は未確定である。",
+          "財政調整75.1％は2023〜2025年度平均の試算、初期費用約624億円・毎年約80億円も試算である。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと99日　99日を数える",
+        "body": [
+          "特別区は4区、区議は合計70人、日常の窓口は24か所そのまま。過去2回の投票率は66.83％から62.35％だった。",
+          "2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票、賛成の場合は2031年1月1日に特別区が設置される。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます　窓口・相談・あと99日",
+        "body": [
+          "窓口は遠くならない。窓口24か所は今の場所のままで、相談は今の場所で続く。",
+          "2月に両議会で審議し、4月11日（予定）に住民投票。有効投票の過半数で決まる。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 21,
     "slug": "yukan21",
     "label": "夕刊 第21号",
