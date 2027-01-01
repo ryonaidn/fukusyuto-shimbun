@@ -11,6 +11,118 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 21,
+    "slug": "yukan21",
+    "label": "夕刊 第21号",
+    "date": "2027年1月1日（金）",
+    "dateISO": "2027-01-01",
+    "edition": "夕刊・全5ページ",
+    "headline": "大阪城も、なにわ筋線も",
+    "sub": "大阪城公園は民間の力で輝く、あと100日",
+    "pdf": "issues/yukan21.pdf",
+    "video": null,
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "大阪城も、なにわ筋線も",
+        "img": "issues/yukan21-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "大阪城公園と、なにわ筋線　今日の一枚絵2枚で伝えた",
+        "img": "issues/yukan21-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "暮らしの心配に答える　大阪城もなにわ筋線も、未来へ",
+        "img": "issues/yukan21-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと100日　進み方を数える",
+        "img": "issues/yukan21-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ",
+        "img": "issues/yukan21-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "大阪城も、なにわ筋線も　元日の大阪",
+        "body": [
+          "応援サイトは元日、一枚絵2枚を追加した。大阪城公園と、なにわ筋線の話だ。身近な仕事は特別区へ、広い仕事は府へ。",
+          "窓口は24か所そのままで、相談は今の場所で続く。住民投票は2027年4月11日（予定）で、あと100日。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "大阪城公園と、なにわ筋線　未来へ進む形",
+        "body": [
+          "大阪城公園は民間の力も取り入れて輝きを増し、なにわ筋線はキタとミナミを直結する。窓口は24か所そのままで相談は今の場所で続く。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "暮らしの心配に答える　止まらない形",
+        "body": [
+          "身近な暮らしは特別区へ、広域の仕事は府で支える。連携協約は法制度だが、片方が予算を通さなければ中身が空洞化するリスクもある。財政調整75.1％は2023〜2025年度平均の試算である。"
+        ],
+        "links": [
+          {
+            "label": "判定所",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/claim.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと100日　段取りとサイトの数字",
+        "body": [
+          "住民投票は2027年4月11日（予定）で、あと100日。2027年2月に府・市両議会で審議し、賛成なら2028年に副首都として始動、2031年1月1日に特別区を設置する。応援サイトはぐるりん先生動画134本、ポッドキャスト78回まで積み上がっている。大阪の天気は今夜早い時間ににわか雨で最低2℃・降水確率70％、明日1月2日は晴れ時々曇りで最高7℃・最低2℃・降水確率0％（weather.com、1日確認）。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ　休憩室と明日の朝刊予告",
+        "body": [
+          "夕刊はカラー多め・写真多めで心を動かす未来を語り、朝刊は数字と段取りを読む。号数は朝刊と通しにせず「夕刊 第N号」で数える。休憩室ではぐるりん先生動画が全134本公開中。明日の朝刊は6時、夕刊は17時発行。"
+        ],
+        "links": [
+          {
+            "label": "休憩室",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/breakroom.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 23,
     "date": "2027年1月1日（金）",
     "dateISO": "2027-01-01",
