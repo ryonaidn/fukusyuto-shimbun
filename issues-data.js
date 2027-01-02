@@ -11,6 +11,146 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 25,
+    "date": "2027年1月3日（日）",
+    "dateISO": "2027-01-03",
+    "edition": "朝刊・全5ページ",
+    "headline": "区長は選挙で選ぶ、決める人が近くに",
+    "sub": "区長は各区に1人、区議は合計70人、住民投票まであと98日",
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "区長は選挙で選ぶ、決める人が近くに",
+        "img": "issues/no25-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "区長を選挙で",
+        "img": "issues/no25-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "区長は誰が選ぶ？",
+        "img": "issues/no25-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと98日　98日を数える",
+        "img": "issues/no25-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます",
+        "img": "issues/no25-5.jpg"
+      }
+    ],
+    "pdf": "issues/no25.pdf",
+    "video": {
+      "no": 202,
+      "title": "副首都新聞 第25号 新聞解説 ― 区長は選挙で選ぶ、決める人が近くに",
+      "src": "https://ryonaidn.github.io/osaka-fukushuto-media/assets/video-shimbun-kaisetsu-25.mp4",
+      "poster": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video-shimbun-kaisetsu-25-poster.jpg",
+      "page": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/video.html#video-202"
+    },
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "区長は選挙で選ぶ、決める人が近くに",
+        "body": [
+          "今の区長は市長が任命した職員で、選挙では選べない。特別区の区長は選挙で選び、区議は合計70人になる。住民投票は2027年4月11日（予定）で、2027年1月3日からあと98日。",
+          "過去2回の住民投票の票差は10,741票と17,167票だった。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "区長を選挙で　選び方を並べる",
+        "body": [
+          "区長は各区に1人、区議は淀川13・北17・中央18・天王寺22の合計70人である。職員配置の目安は約12,800人である。",
+          "2027年2月に府・市両議会で審議し、住民投票は2027年4月11日（予定）である。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "区長は誰が選ぶ？　選び方を分ける",
+        "body": [
+          "今の区長は市長が任命した職員で、特別区の区長は選挙で選ぶ。個別料金の将来額は未確定である。",
+          "財政調整75.1％は2023〜2025年度平均の試算、初期費用約624億円・毎年約80億円も試算である。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと98日　98日を数える",
+        "body": [
+          "特別区は4区、区議は合計70人、日常の窓口は24か所そのまま。過去2回の投票率は66.83％から62.35％だった。",
+          "2027年2月に府・市両議会で審議、2027年4月11日（予定）に住民投票、賛成の場合は2031年1月1日に特別区が設置される。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "気になる問いに答えます　区長・区議会・あと98日",
+        "body": [
+          "区長は選挙で選ぶ。今の区長は市長が任命した職員で、選挙では選べない。",
+          "2月に両議会で審議し、4月11日（予定）に住民投票。有効投票の過半数で決まる。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          },
+          {
+            "label": "数字で見る副首都",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/numbers.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 22,
     "slug": "yukan22",
     "label": "夕刊 第22号",
