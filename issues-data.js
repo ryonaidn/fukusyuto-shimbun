@@ -11,6 +11,118 @@
 // このファイルは JSON として読める形（キーは引用符つき）を維持すること。
 const ISSUES = [
   {
+    "no": 22,
+    "slug": "yukan22",
+    "label": "夕刊 第22号",
+    "date": "2027年1月2日（土）",
+    "dateISO": "2027-01-02",
+    "edition": "夕刊・全5ページ",
+    "headline": "美術館も、うめきたも",
+    "sub": "美術館・博物館は専門の法人が守る、あと99日",
+    "pdf": "issues/yukan22.pdf",
+    "video": null,
+    "pages": [
+      {
+        "label": "1面",
+        "kicker": "一面",
+        "headline": "美術館も、うめきたも",
+        "img": "issues/yukan22-1.jpg"
+      },
+      {
+        "label": "2面",
+        "kicker": "特集",
+        "headline": "美術館と、うめきた　今日の一枚絵2枚で伝えた",
+        "img": "issues/yukan22-2.jpg"
+      },
+      {
+        "label": "3面",
+        "kicker": "検証",
+        "headline": "暮らしの心配に答える　美術館もうめきたも、大阪の顔",
+        "img": "issues/yukan22-3.jpg"
+      },
+      {
+        "label": "4面",
+        "kicker": "数字と段取り",
+        "headline": "あと99日　進み方を数える",
+        "img": "issues/yukan22-4.jpg"
+      },
+      {
+        "label": "5面",
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ",
+        "img": "issues/yukan22-5.jpg"
+      }
+    ],
+    "articles": [
+      {
+        "kicker": "一面",
+        "headline": "美術館も、うめきたも　大阪の顔",
+        "body": [
+          "応援サイトは2日、一枚絵2枚を追加した。美術館・博物館と、グラングリーン大阪の話だ。身近な仕事は特別区へ、広い仕事は府へ。",
+          "窓口は24か所そのままで、相談は今の場所で続く。住民投票は2027年4月11日（予定）で、あと99日。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "特集",
+        "headline": "美術館と、うめきた　文化と緑の形",
+        "body": [
+          "美術館・博物館は専門の法人が守り続け、グラングリーン大阪でうめきたは緑に包まれていく。窓口は24か所そのままで相談は今の場所で続く。"
+        ],
+        "links": [
+          {
+            "label": "Q&A 110件",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/qa.html"
+          }
+        ]
+      },
+      {
+        "kicker": "検証",
+        "headline": "暮らしの心配に答える　止まらない形",
+        "body": [
+          "身近な暮らしは特別区へ、広域の仕事は府で支える。連携協約は法制度だが、片方が予算を通さなければ中身が空洞化するリスクもある。財政調整75.1％は2023〜2025年度平均の試算である。"
+        ],
+        "links": [
+          {
+            "label": "判定所",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/claim.html"
+          }
+        ]
+      },
+      {
+        "kicker": "数字と段取り",
+        "headline": "あと99日　段取りとサイトの数字",
+        "body": [
+          "住民投票は2027年4月11日（予定）で、あと99日。2027年2月に府・市両議会で審議し、賛成なら2028年に副首都として始動、2031年1月1日に特別区を設置する。応援サイトはぐるりん先生動画139本、ポッドキャスト78回まで積み上がっている。大阪の天気は今夜早い時間に弱い雨で最低1℃、明日1月3日は晴れ時々曇りで最高7℃・最低0℃・降水確率0％（weather.com、2日確認）。"
+        ],
+        "links": [
+          {
+            "label": "応援サイトの新聞タブ",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/shimbun.html"
+          }
+        ]
+      },
+      {
+        "kicker": "読みもの",
+        "headline": "ぐるりん夕刊だよ　休憩室と明日の朝刊予告",
+        "body": [
+          "夕刊はカラー多め・写真多めで心を動かす未来を語り、朝刊は数字と段取りを読む。号数は朝刊と通しにせず「夕刊 第N号」で数える。休憩室ではぐるりん先生動画が全139本公開中。明日の朝刊は6時、夕刊は17時発行。"
+        ],
+        "links": [
+          {
+            "label": "休憩室",
+            "url": "https://ryonaidn.github.io/osaka-fukushuto-ouen/assets/breakroom.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "no": 24,
     "date": "2027年1月2日（土）",
     "dateISO": "2027-01-02",
